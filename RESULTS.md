@@ -4,7 +4,7 @@ Every number here comes from our own runs. Method, model build and sample size a
 Nothing is rounded in our favour, and the cases where a frontier model passes are listed with the
 cases where it fails.
 
-## Method, for all four
+## Method, for all five
 
 - Fresh environment per run. No run is reused, no state carries over.
 - Runs cut off by a usage limit are excluded and re-run, so no partial week counts as a failure.
@@ -94,6 +94,35 @@ changes and cancellations, declining with the right reason.
 delayed information and state that changes while you work; it does not teach open-ended exploration.
 The stated reasons are short and template-like — mask or rewrite them if you want free-form
 reasoning.
+
+## Relay dispatch SFT traces (298)
+
+Each trace runs a full dispatch week to the end through written briefs alone: reading the inbox and
+the reports before writing anything, putting every change that happened since Monday into the brief
+it affects, recalling a brief when the world moved while it sat in a worker's queue, ordering parts
+once, invoicing the real cost, and closing cancelled work without an invoice.
+
+- **298 of 298 kept**: a week is written to the file only if the hidden grader scores it 1.000 with
+  zero handoff faults of any of the six classes.
+- **Every trace replays.** `sftcheck.py` rebuilds each week from the recipe carried in the record,
+  runs the trace's bash commands through a real shell in order, and grades the end state. 298 of 298
+  reproduce the score they claim. The five free sample weeks ship with that checker, so this is a
+  claim you can run rather than one you have to believe.
+- 68,827 tool calls; median 244 calls and 80 briefs per week; 15,073 distinct stated reasons;
+  ~13.2M tokens across 138,548 messages.
+- Four tiers: 120 weeks at 12 jobs, 119 at 16 jobs with cross-job dependencies, 54 at 20 jobs with
+  composed traps, and 5 on the sold tier itself (20 jobs, every read and brief costing 1.5x).
+- 63 of the weeks needed a brief pulled back and rewritten (119 recalls in all); that behaviour is in
+  the traces, with the reason stated.
+- Produced by a strictly text-fed reference policy - it may use nothing but the text the desk printed
+  to it - so no trace contains a fact an agent could not have read, and no model output is involved.
+- Open-weight baseline on the matching environment's hardest tier: Nemotron 3.5 Super VL scored
+  0.552, with 46 handoff faults in one week (24 briefs to someone who could not do the job, 14
+  duplicate orders, 7 stale values, one job worked after cancellation). These weeks contain none.
+
+**Honest limits.** One environment at four difficulties, and only five weeks at the sold tier,
+because the producer itself grades a perfect week on only 5 of those 24 worlds. The stated reasons are
+short and shaped by templates - mask or rewrite them if you want free-form reasoning.
 
 ## Memdrift SFT traces (500)
 
