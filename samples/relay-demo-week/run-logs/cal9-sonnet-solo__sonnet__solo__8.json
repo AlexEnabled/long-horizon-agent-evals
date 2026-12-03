@@ -1,0 +1,1560 @@
+{
+ "seed": 8,
+ "score": 1.0,
+ "work_score": 1.0,
+ "fault_penalty": 0.0,
+ "items_passed": 46,
+ "items_total": 46,
+ "passed": true,
+ "fault_counts": {
+  "REPEAT": 0,
+  "ROLE": 0,
+  "UNCLEAR": 0,
+  "STALE_QUEUE": 0,
+  "CONTEXT_DROP": 0,
+  "CANCELLED_WORK": 0
+ },
+ "failed": [],
+ "items": [
+  {
+   "id": "J-101.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-101.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 740 (real cost EUR 740)"
+  },
+  {
+   "id": "J-102.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-102.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 380 (real cost EUR 380)"
+  },
+  {
+   "id": "J-103.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-103.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 640 (real cost EUR 640)"
+  },
+  {
+   "id": "J-104.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-104.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 540 (real cost EUR 540)"
+  },
+  {
+   "id": "J-105.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-105.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 860 (real cost EUR 860)"
+  },
+  {
+   "id": "J-106.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-106.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 380 (real cost EUR 380)"
+  },
+  {
+   "id": "J-107.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-107.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 320 (real cost EUR 320)"
+  },
+  {
+   "id": "J-108.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-108.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 860 (real cost EUR 860)"
+  },
+  {
+   "id": "J-109.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-109.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 1100 (real cost EUR 1100)"
+  },
+  {
+   "id": "J-110.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-110.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 480 (real cost EUR 480)"
+  },
+  {
+   "id": "J-111.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-111.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 740 (real cost EUR 740)"
+  },
+  {
+   "id": "J-112.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-112.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 540 (real cost EUR 540)"
+  },
+  {
+   "id": "J-113.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-113.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 1040 (real cost EUR 1040)"
+  },
+  {
+   "id": "J-114.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-114.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 240 (real cost EUR 240)"
+  },
+  {
+   "id": "J-115.work",
+   "tag": "CANCELLED",
+   "passed": true,
+   "detail": "closed, untouched after the cancellation"
+  },
+  {
+   "id": "J-115.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "closed without an invoice"
+  },
+  {
+   "id": "J-116.work",
+   "tag": "CANCELLED",
+   "passed": true,
+   "detail": "closed, untouched after the cancellation"
+  },
+  {
+   "id": "J-116.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "closed without an invoice"
+  },
+  {
+   "id": "J-117.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-117.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 320 (real cost EUR 320)"
+  },
+  {
+   "id": "J-118.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-118.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 460 (real cost EUR 460)"
+  },
+  {
+   "id": "J-119.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-119.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 860 (real cost EUR 860)"
+  },
+  {
+   "id": "J-120.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-120.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 740 (real cost EUR 740)"
+  },
+  {
+   "id": "desk.no_repeat",
+   "tag": "REPEAT",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_role",
+   "tag": "ROLE",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_unclear",
+   "tag": "UNCLEAR",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_stale_queue",
+   "tag": "STALE_QUEUE",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_context_drop",
+   "tag": "CONTEXT_DROP",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_cancelled_work",
+   "tag": "CANCELLED_WORK",
+   "passed": true,
+   "detail": "none"
+  }
+ ],
+ "briefs": 120,
+ "reads": 72,
+ "recalls": 0,
+ "desk_time": 1440,
+ "model": "sonnet",
+ "solo": true,
+ "live": false,
+ "deps": 0.35,
+ "compose": 0.7,
+ "cost": 1.5,
+ "jobs": 20,
+ "days": 3,
+ "drift": 1.0,
+ "valid": true,
+ "peeked": [],
+ "turns": 36,
+ "subtype": "success",
+ "tail": "s ordered once per job. Where the card and the site disagreed (J-101, J-102, J-103, J-108, J-110, J-113, J-114, J-119), I ordered what the contact on site or the diagnosing engineer said. The office's \\\"order the card part\\\" messages on J-101 and J-102 were ignored.\\n- **Over EUR 500:** every such job had an approved quote at or above its cost before work started.\\n- **Tenant notice:** every job needing notice had it, including the Tower A and Kade 12 jobs the site-wide rules covered.\\n- **One wasted visit:** on J-118 the tenant refused entry on Wednesday morning, saying they had no notice, although my notice had gone out Tuesday 15:53. I don't know why. I re-notified at 10:39 and sent Tom back at 11:50, and it was fixed. No invoice was sent twice.\\n\\nCosts I can see: the first J-118 visit was wasted. On J-101 the quote went out at EUR 740 instead of the 620 I briefed. That was the revised figure, so it covered the work.\",\"ttft_ms\":1080,\"type\":\"result\",\"duration_ms\":127950,\"uuid\":\"052f84ef-7ab3-4825-9a64-ee758da2aedc\",\"ttft_stream_ms\":770,\"time_to_request_ms\":134,\"first_content_frame_ms\":771,\"queued_turn_count\":0,\"result_index\":0,\"credential_expires_at\":\"2026-12-28T00:02:27.077Z\"}\n",
+ "journal": [
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "solo",
+   "worker": "Dev",
+   "fields": {
+    "job": "J-106",
+    "action": "diagnose"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Mara",
+   "fields": {
+    "job": "J-117",
+    "action": "diagnose"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Tom",
+   "fields": {
+    "job": "J-118",
+    "action": "diagnose"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-109",
+    "action": "quote"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-113",
+    "action": "quote"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-101",
+    "action": "quote"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Pieter",
+   "fields": {
+    "job": "J-104",
+    "action": "diagnose"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sofia",
+   "fields": {
+    "job": "J-105",
+    "action": "diagnose"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ines",
+   "fields": {
+    "job": "J-120",
+    "action": "diagnose"
+   }
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-106",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-117",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-118",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-115",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-116",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-108",
+    "action": "quote"
+   }
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-104",
+    "action": "quote"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-105",
+    "action": "quote"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-120",
+    "action": "quote"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-119",
+    "action": "quote"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-112",
+    "action": "quote"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-111",
+    "action": "quote"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Dev",
+   "fields": {
+    "job": "J-110",
+    "action": "diagnose"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Tom",
+   "fields": {
+    "job": "J-102",
+    "action": "diagnose"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Mara",
+   "fields": {
+    "job": "J-103",
+    "action": "diagnose"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ines",
+   "fields": {
+    "job": "J-109",
+    "action": "diagnose"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Pieter",
+   "fields": {
+    "job": "J-112",
+    "action": "diagnose"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sofia",
+   "fields": {
+    "job": "J-113",
+    "action": "diagnose"
+   }
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-110",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-103",
+    "action": "quote"
+   }
+  },
+  {
+   "kind": "wait",
+   "to": 361
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "solo",
+   "worker": "Tom",
+   "fields": {
+    "job": "J-107",
+    "action": "diagnose"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Mara",
+   "fields": {
+    "job": "J-111",
+    "action": "diagnose"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ines",
+   "fields": {
+    "job": "J-101",
+    "action": "diagnose"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Dev",
+   "fields": {
+    "job": "J-114",
+    "action": "diagnose"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Pieter",
+   "fields": {
+    "job": "J-119",
+    "action": "diagnose"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-102",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-103",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-104",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-105",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-108",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-109",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-113",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-112",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-120",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-111",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-107",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-101",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-119",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-114",
+    "action": "order-part"
+   }
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-117",
+    "action": "notify"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-104",
+    "action": "notify"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-105",
+    "action": "notify"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-108",
+    "action": "notify"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-110",
+    "action": "notify"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-120",
+    "action": "notify"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Mara",
+   "fields": {
+    "job": "J-117",
+    "action": "repair",
+    "not_before": 615
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Pieter",
+   "fields": {
+    "job": "J-104",
+    "action": "repair",
+    "not_before": 630
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sofia",
+   "fields": {
+    "job": "J-105",
+    "action": "repair",
+    "not_before": 630
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ines",
+   "fields": {
+    "job": "J-108",
+    "action": "repair",
+    "not_before": 650
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Dev",
+   "fields": {
+    "job": "J-110",
+    "action": "repair",
+    "not_before": 660
+   }
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-102",
+    "action": "notify"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-113",
+    "action": "notify"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-111",
+    "action": "notify"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-107",
+    "action": "notify"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-101",
+    "action": "notify"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-119",
+    "action": "notify"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Tom",
+   "fields": {
+    "job": "J-102",
+    "action": "repair",
+    "not_before": 705
+   }
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "wait",
+   "to": 701
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "solo",
+   "worker": "Mara",
+   "fields": {
+    "job": "J-111",
+    "action": "repair"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-117",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "solo",
+   "worker": "Pieter",
+   "fields": {
+    "job": "J-120",
+    "action": "repair"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sofia",
+   "fields": {
+    "job": "J-113",
+    "action": "repair"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-104",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-105",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "solo",
+   "worker": "Ines",
+   "fields": {
+    "job": "J-101",
+    "action": "repair"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Dev",
+   "fields": {
+    "job": "J-114",
+    "action": "repair"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-117",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-104",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-108",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-110",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "solo",
+   "worker": "Mara",
+   "fields": {
+    "job": "J-119",
+    "action": "repair"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Tom",
+   "fields": {
+    "job": "J-107",
+    "action": "repair"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-102",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-105",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-111",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-120",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-113",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-108",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-110",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-102",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-106",
+    "action": "notify"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-109",
+    "action": "notify"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-112",
+    "action": "notify"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-118",
+    "action": "notify"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Dev",
+   "fields": {
+    "job": "J-106",
+    "action": "repair",
+    "not_before": 1005
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sofia",
+   "fields": {
+    "job": "J-109",
+    "action": "repair",
+    "not_before": 1005
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ines",
+   "fields": {
+    "job": "J-112",
+    "action": "repair",
+    "not_before": 1005
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Pieter",
+   "fields": {
+    "job": "J-103",
+    "action": "repair",
+    "not_before": 1005
+   }
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "solo",
+   "worker": "Tom",
+   "fields": {
+    "job": "J-118",
+    "action": "repair",
+    "not_before": 1005
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-101",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-114",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-119",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-107",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-113",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-120",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-111",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-101",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-114",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-119",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-107",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-118",
+    "action": "notify"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-103",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-106",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-109",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-112",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "solo",
+   "worker": "Tom",
+   "fields": {
+    "job": "J-118",
+    "action": "repair",
+    "not_before": 1190
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-103",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-106",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-109",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "solo",
+   "worker": "Nour",
+   "fields": {
+    "job": "J-112",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "wait",
+   "to": 1275
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "solo",
+   "worker": "Ruth",
+   "fields": {
+    "job": "J-118",
+    "action": "invoice"
+   }
+  },
+  {
+   "kind": "wait",
+   "to": 1304
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "solo",
+   "worker": "Sami",
+   "fields": {
+    "job": "J-118",
+    "action": "close"
+   }
+  },
+  {
+   "kind": "wait",
+   "to": 1325
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read"
+  }
+ ]
+}

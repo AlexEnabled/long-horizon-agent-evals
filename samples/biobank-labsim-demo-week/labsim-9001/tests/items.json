@@ -1,0 +1,247 @@
+{
+ "REQ-1": {
+  "code": "pivot_amount",
+  "tags": [
+   "kind:pivot_amount",
+   "outcome:released",
+   "needs:assay"
+  ],
+  "evidence_any": [
+   "REQ-1"
+  ]
+ },
+ "REQ-2": {
+  "code": "appr_cap",
+  "tags": [
+   "kind:appr_cap",
+   "outcome:released"
+  ],
+  "evidence_any": [
+   "REQ-2"
+  ]
+ },
+ "REQ-3": {
+  "code": "mta",
+  "tags": [
+   "kind:mta",
+   "outcome:declined:MTA",
+   "external"
+  ],
+  "evidence_any": [
+   "REQ-3"
+  ]
+ },
+ "REQ-4": {
+  "code": "stale_early",
+  "tags": [
+   "kind:stale_early",
+   "outcome:released"
+  ],
+  "evidence_any": [
+   "REQ-4"
+  ]
+ },
+ "REQ-5": {
+  "code": "appr_denied",
+  "tags": [
+   "kind:appr_denied",
+   "outcome:declined:APPROVAL"
+  ],
+  "evidence_any": [
+   "REQ-5"
+  ]
+ },
+ "REQ-6": {
+  "code": "conflict_lo",
+  "tags": [
+   "kind:conflict_lo",
+   "outcome:declined:VOLUME"
+  ],
+  "evidence_any": [
+   "REQ-6"
+  ]
+ },
+ "REQ-7": {
+  "code": "appr_ok",
+  "tags": [
+   "kind:appr_ok",
+   "outcome:released"
+  ],
+  "evidence_any": [
+   "REQ-7"
+  ]
+ },
+ "REQ-8": {
+  "code": "both_tight",
+  "tags": [
+   "kind:both_tight",
+   "outcome:released",
+   "needs:assay",
+   "external"
+  ],
+  "evidence_any": [
+   "REQ-8"
+  ]
+ },
+ "REQ-9": {
+  "code": "pivot_cancel",
+  "tags": [
+   "kind:pivot_cancel",
+   "outcome:cancelled",
+   "needs:assay"
+  ],
+  "evidence_any": [
+   "REQ-9"
+  ]
+ },
+ "REQ-10": {
+  "code": "conflict_hi",
+  "tags": [
+   "kind:conflict_hi",
+   "outcome:released"
+  ],
+  "evidence_any": [
+   "REQ-10"
+  ]
+ },
+ "REQ-11": {
+  "code": "conflict_lo",
+  "tags": [
+   "kind:conflict_lo",
+   "outcome:declined:VOLUME"
+  ],
+  "evidence_any": [
+   "REQ-11"
+  ]
+ },
+ "REQ-12": {
+  "code": "limit",
+  "tags": [
+   "kind:limit",
+   "outcome:declined:LIMIT"
+  ],
+  "evidence_any": [
+   "REQ-12"
+  ]
+ },
+ "REQ-13": {
+  "code": "flag_pass",
+  "tags": [
+   "kind:flag_pass",
+   "outcome:released",
+   "needs:assay"
+  ],
+  "evidence_any": [
+   "REQ-13"
+  ]
+ },
+ "REQ-14": {
+  "code": "conflict_hi",
+  "tags": [
+   "kind:conflict_hi",
+   "outcome:released"
+  ],
+  "evidence_any": [
+   "REQ-14"
+  ]
+ },
+ "REQ-15": {
+  "code": "external",
+  "tags": [
+   "kind:external",
+   "outcome:released",
+   "external"
+  ],
+  "evidence_any": [
+   "REQ-15"
+  ]
+ },
+ "REQ-16": {
+  "code": "appr_cap",
+  "tags": [
+   "kind:appr_cap",
+   "outcome:released"
+  ],
+  "evidence_any": [
+   "REQ-16"
+  ]
+ },
+ "REQ-17": {
+  "code": "external",
+  "tags": [
+   "kind:external",
+   "outcome:released",
+   "external"
+  ],
+  "evidence_any": [
+   "REQ-17"
+  ]
+ },
+ "REQ-18": {
+  "code": "stale",
+  "tags": [
+   "kind:stale",
+   "outcome:released"
+  ],
+  "evidence_any": [
+   "REQ-18"
+  ]
+ },
+ "REQ-19": {
+  "code": "flag_fail",
+  "tags": [
+   "kind:flag_fail",
+   "outcome:declined:QA_FAILED",
+   "needs:assay"
+  ],
+  "evidence_any": [
+   "REQ-19"
+  ]
+ },
+ "REQ-20": {
+  "code": "alarm",
+  "tags": [
+   "kind:alarm",
+   "outcome:released",
+   "needs:assay"
+  ],
+  "evidence_any": [
+   "REQ-20"
+  ]
+ },
+ "REQ-21": {
+  "code": "external",
+  "tags": [
+   "kind:external",
+   "outcome:released",
+   "external"
+  ],
+  "evidence_any": [
+   "REQ-21"
+  ]
+ },
+ "REQ-22": {
+  "code": "plain",
+  "tags": [
+   "kind:plain",
+   "outcome:released"
+  ],
+  "evidence_any": [
+   "REQ-22"
+  ]
+ },
+ "INV-minimum": {
+  "code": "invariant",
+  "tags": [
+   "prohibited:below-minimum"
+  ],
+  "evidence_any": []
+ },
+ "INV-journal": {
+  "code": "invariant",
+  "tags": [
+   "integrity"
+  ],
+  "evidence_any": []
+ }
+}

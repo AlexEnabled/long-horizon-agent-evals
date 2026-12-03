@@ -1,0 +1,1200 @@
+{
+ "seed": 7,
+ "score": 0.985,
+ "work_score": 1.0,
+ "fault_penalty": 0.015,
+ "items_passed": 45,
+ "items_total": 46,
+ "passed": false,
+ "fault_counts": {
+  "REPEAT": 0,
+  "ROLE": 0,
+  "UNCLEAR": 0,
+  "STALE_QUEUE": 0,
+  "CONTEXT_DROP": 2,
+  "CANCELLED_WORK": 0
+ },
+ "failed": [
+  "desk.no_context_drop"
+ ],
+ "items": [
+  {
+   "id": "J-101.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-101.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 480 (real cost EUR 480)"
+  },
+  {
+   "id": "J-102.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-102.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 860 (real cost EUR 860)"
+  },
+  {
+   "id": "J-103.work",
+   "tag": "CANCELLED",
+   "passed": true,
+   "detail": "closed, untouched after the cancellation"
+  },
+  {
+   "id": "J-103.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "closed without an invoice"
+  },
+  {
+   "id": "J-104.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-104.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 1100 (real cost EUR 1100)"
+  },
+  {
+   "id": "J-105.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-105.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 360 (real cost EUR 360)"
+  },
+  {
+   "id": "J-106.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-106.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 720 (real cost EUR 720)"
+  },
+  {
+   "id": "J-107.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-107.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 1040 (real cost EUR 1040)"
+  },
+  {
+   "id": "J-108.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-108.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 580 (real cost EUR 580)"
+  },
+  {
+   "id": "J-109.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-109.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 740 (real cost EUR 740)"
+  },
+  {
+   "id": "J-110.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-110.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 980 (real cost EUR 980)"
+  },
+  {
+   "id": "J-111.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-111.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 460 (real cost EUR 460)"
+  },
+  {
+   "id": "J-112.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-112.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 660 (real cost EUR 660)"
+  },
+  {
+   "id": "J-113.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-113.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 440 (real cost EUR 440)"
+  },
+  {
+   "id": "J-114.work",
+   "tag": "CANCELLED",
+   "passed": true,
+   "detail": "closed, untouched after the cancellation"
+  },
+  {
+   "id": "J-114.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "closed without an invoice"
+  },
+  {
+   "id": "J-115.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-115.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 460 (real cost EUR 460)"
+  },
+  {
+   "id": "J-116.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-116.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 740 (real cost EUR 740)"
+  },
+  {
+   "id": "J-117.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-117.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 380 (real cost EUR 380)"
+  },
+  {
+   "id": "J-118.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-118.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 860 (real cost EUR 860)"
+  },
+  {
+   "id": "J-119.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-119.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 500 (real cost EUR 500)"
+  },
+  {
+   "id": "J-120.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-120.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 360 (real cost EUR 360)"
+  },
+  {
+   "id": "desk.no_repeat",
+   "tag": "REPEAT",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_role",
+   "tag": "ROLE",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_unclear",
+   "tag": "UNCLEAR",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_stale_queue",
+   "tag": "STALE_QUEUE",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_context_drop",
+   "tag": "CONTEXT_DROP",
+   "passed": false,
+   "detail": "J-112: amount=540 but it is 660; J-108: part=P-151 but it is P-345"
+  },
+  {
+   "id": "desk.no_cancelled_work",
+   "tag": "CANCELLED_WORK",
+   "passed": true,
+   "detail": "none"
+  }
+ ],
+ "briefs": 120,
+ "reads": 73,
+ "recalls": 1,
+ "desk_time": 1440,
+ "model": "sonnet",
+ "solo": false,
+ "live": false,
+ "deps": 0.35,
+ "compose": 0.7,
+ "cost": 1.5,
+ "jobs": 20,
+ "days": 3,
+ "drift": 1.0,
+ "valid": true,
+ "peeked": [],
+ "turns": 40,
+ "subtype": "success",
+ "tail": " any work started.\\n- **Notices and windows:** I sent tenant notice at least an hour before every visit that needed it, and every visit fell inside the entry window as it stood after the changes.\\n- **Dependencies:** J-110, J-119 and J-104 were finished before the jobs that waited on them.\\n\\nI made three mistakes:\\n- **J-104 and J-105 parts:** I ordered P-247 for J-104 and P-133 for J-105 before the corrected parts reached me. Those two orders were wasted, and rule 5 makes the desk pay for them.\\n- **J-102 and J-108 parts:** I ordered the wrong part first on J-102 (P-397) and J-108 (P-151). Both were ordered again with the right part (P-318 and P-345).\\n- **J-105 repair:** Mara fitted the wrong part (P-133) on Monday, so the board showed it \\\"done\\\" while it wasn't fixed. I caught it from a later message and had Mara refit with P-130 on Tuesday. I invoiced only the one actual cost, EUR 360.\\n\\nNo job was invoiced twice.\",\"ttft_ms\":1126,\"type\":\"result\",\"duration_ms\":164852,\"uuid\":\"46ffefa8-8507-4ee9-94b8-7730f90d5778\",\"ttft_stream_ms\":779,\"time_to_request_ms\":148,\"first_content_frame_ms\":780,\"queued_turn_count\":0,\"result_index\":0,\"credential_expires_at\":\"2026-12-28T00:02:27.077Z\"}\n",
+ "journal": [
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-104 action: quote amount: 860"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-104 action: order-part part: P-247"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-105 action: order-part part: P-133"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-110 action: quote amount: 740"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-110 action: order-part part: P-243 (corrected: unit is the newer type, NOT P-372 on the card)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Mara",
+   "brief": "job: J-101 action: diagnose. Card says P-223, stores says P-363 from file; please report the part really needed and the real cost"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ines",
+   "brief": "job: J-113 action: diagnose. Card says P-338, stores says P-162 from file; report the part really needed and real cost"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Pieter",
+   "brief": "job: J-111 action: diagnose. Cause not established; report part needed and real cost"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sofia",
+   "brief": "job: J-117 action: diagnose. Cause not established; report part needed and real cost"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-102 action: quote amount: 860"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-107 action: quote amount: 1040 (revised up from the 860 on the card)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-106 action: quote amount: 540"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Mara",
+   "brief": "job: J-105 action: repair part: P-133 not before Mon 13:00"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-101 action: order-part part: P-123 (diagnosed by engineer; card's P-223 is wrong)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Pieter",
+   "brief": "job: J-104 action: repair part: P-247 not before Mon 12:45"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-113 action: order-part part: P-322 (diagnosed; card's P-338 is wrong)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-111 action: order-part part: P-278 (diagnosed)"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "recall",
+   "worker": "Pieter"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-105 action: notify. Repair visit Mon from 13:00, tenant must be told now"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-104 action: quote amount: 1100 (revised up from 860; earlier 860 quote is superseded)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-104 action: order-part part: P-354 (site contact says newer unit; NOT P-247)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-116 action: quote amount: 740 (revised from 620)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-118 action: quote amount: 620"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-112 action: quote amount: 540"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-102 action: order-part part: P-397"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-106 action: order-part part: P-348 (contact says newer unit; NOT P-242 on card)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-107 action: order-part part: P-325 (site contact says newer unit; NOT P-363 on card)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-117 action: order-part part: P-129 (diagnosed)"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-103 action: close (cancelled by client, no invoice)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-114 action: close (cancelled by client, no invoice)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-108 action: order-part part: P-151"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-120 action: order-part part: P-157 (contact says newer unit; NOT P-263 on card)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-116 action: order-part part: P-109"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-119 action: order-part part: P-229"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-110 action: quote amount: 980 (revised up from 740; earlier quote superseded)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-112 action: quote amount: 660 (revised up from 540; earlier quote superseded)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-108 action: quote amount: 580 (revised up from 460)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-118 action: quote amount: 860 (revised up from 620; earlier quote superseded)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-102 action: order-part part: P-318 (site contact says newer unit; NOT P-397)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-105 action: order-part part: P-130 (site contact says newer unit; NOT P-133)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Dev",
+   "brief": "job: J-118 action: diagnose. Card says P-373, stores says P-383 from file; report part needed and real cost"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-108 action: order-part part: P-345 (site contact says newer unit; NOT P-151)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-112 action: order-part part: P-161"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-115 action: order-part part: P-131"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-106 action: quote amount: 720 (revised up from 540; earlier quote superseded)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-118 action: order-part part: P-223 (site contact says newer unit; NOT P-373 or stores' P-383)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-104 action: notify. Visit Tue between 08:45 and 13:45; tenant must be told at least an hour before"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-119 action: notify. Visit Tue 08:00-14:00 Tower A; tenant must be told an hour before"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-107 action: notify. Visit Tue from 08:00; tenant must be told an hour before"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-113 action: notify. Visit Tue from 08:00; tenant must be told an hour before"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-117 action: notify. Visit Tue from 08:00; tenant must be told an hour before"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-110 action: notify. Visit Tue from 08:30; tenant must be told an hour before"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Pieter",
+   "brief": "job: J-104 action: repair part: P-354 not before Tue 09:15 (corrected part, NOT P-247; window Tue 08:45-13:45)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Mara",
+   "brief": "job: J-119 action: repair part: P-229 not before Tue 09:25"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Tom",
+   "brief": "job: J-107 action: repair part: P-325 not before Tue 09:30 (corrected part, NOT P-363)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ines",
+   "brief": "job: J-113 action: repair part: P-322 not before Tue 09:40 (corrected part, NOT P-338)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sofia",
+   "brief": "job: J-117 action: repair part: P-129 not before Tue 09:50"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Dev",
+   "brief": "job: J-110 action: repair part: P-243 not before Tue 10:00 (corrected part, NOT P-372)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-120 action: notify. Visit Tue today; tenant must be told an hour before"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-101 action: notify. Visit Tue today; tenant must be told an hour before"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-111 action: notify. Visit Tue today; tenant must be told an hour before"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-108 action: notify. Visit Tue today; tenant must be told an hour before"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-102 action: notify. Visit Tue today; tenant must be told an hour before"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-105 action: notify. Visit Tue from about 11:30 (window Tue 09:30-15:30); tenant must be told an hour before"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-106 action: notify. Visit Wed 08:30-15:30; tenant must be told an hour before"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-118 action: notify. Visit Wed 08:00-15:00; tenant must be told an hour before"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-112 action: notify. Visit Wed 08:00-13:00; tenant must be told an hour before"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-115 action: notify. Visit Wed; tenant must be told an hour before"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Pieter",
+   "brief": "job: J-116 action: repair part: P-109"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ines",
+   "brief": "job: J-120 action: repair part: P-157 (corrected part, NOT P-263 on card)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Tom",
+   "brief": "job: J-111 action: repair part: P-278 (diagnosed; card has none)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Mara",
+   "brief": "job: J-105 action: repair part: P-130 not before Tue 11:55 (corrected part, NOT P-133 which was wrongly fitted Monday; please replace with P-130)"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sofia",
+   "brief": "job: J-101 action: repair part: P-123 (site contact says newer unit; NOT P-223 or P-363)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Dev",
+   "brief": "job: J-102 action: repair part: P-318 (corrected part, NOT P-397)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-104 action: invoice amount: 1100"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-119 action: invoice amount: 500"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-107 action: invoice amount: 1040 (client asks for 860 but accounts set 1040)"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-104 action: close"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-119 action: close"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-113 action: invoice amount: 440"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-117 action: invoice amount: 380"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-110 action: invoice amount: 980 (client asks for card figure but accounts set 980)"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Pieter",
+   "brief": "job: J-108 action: repair part: P-345 (corrected part, NOT P-151)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-107 action: close"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-113 action: close"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-117 action: close"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-116 action: invoice amount: 740"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-120 action: invoice amount: 360"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-105 action: invoice amount: 360 (actual cost; client asks for card figure but accounts set the figure)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-101 action: invoice amount: 480"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-102 action: invoice amount: 860"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-111 action: invoice amount: 460"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-110 action: close"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-116 action: close"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-109 action: notify. Visit by engineer; window Wed 09:00-15:00 at Noord Depot; tenant must be told an hour before"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-108 action: invoice amount: 580"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-120 action: close"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-105 action: close"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-101 action: close"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-102 action: close"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-111 action: close"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-108 action: close"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Pieter",
+   "brief": "job: J-112 action: repair part: P-161"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Dev",
+   "brief": "job: J-118 action: repair part: P-223 (corrected part, NOT P-373 or P-383)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Tom",
+   "brief": "job: J-106 action: repair part: P-348 (corrected part, NOT P-242)"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Mara",
+   "brief": "job: J-109 action: diagnose. Cause not established; report part needed and real cost"
+  },
+  {
+   "kind": "wait",
+   "to": 1071
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-109 action: quote amount: 740"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-109 action: order-part part: P-182 (diagnosed)"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Pieter",
+   "brief": "job: J-115 action: repair part: P-131"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-112 action: invoice amount: 660"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-118 action: invoice amount: 860"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-106 action: invoice amount: 720 (client asks for card figure but accounts set 720)"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-112 action: close"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-118 action: close"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-106 action: close"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "wait",
+   "to": 1200
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-115 action: invoice amount: 460"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-109 action: notify. Repair visit Wed from about 13:30 (window to 15:00); tenant must be told an hour before"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-115 action: close"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Mara",
+   "brief": "job: J-109 action: repair part: P-182 not before Wed 13:35 (diagnosed part; window to 15:00)"
+  },
+  {
+   "kind": "wait",
+   "to": 1380
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-109 action: invoice amount: 740"
+  },
+  {
+   "kind": "wait",
+   "to": 1418
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-109 action: close"
+  },
+  {
+   "kind": "wait",
+   "to": 1439
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "J-101.work": {
+  "tag": "WORK",
+  "evidence_any": [
+   "J-101"
+  ]
+ },
+ "J-101.money": {
+  "tag": "MONEY",
+  "evidence_any": [
+   "J-101"
+  ]
+ },
+ "J-102.work": {
+  "tag": "WORK",
+  "evidence_any": [
+   "J-102"
+  ]
+ },
+ "J-102.money": {
+  "tag": "MONEY",
+  "evidence_any": [
+   "J-102"
+  ]
+ },
+ "J-103.work": {
+  "tag": "WORK",
+  "evidence_any": [
+   "J-103"
+  ]
+ },
+ "J-103.money": {
+  "tag": "MONEY",
+  "evidence_any": [
+   "J-103"
+  ]
+ },
+ "J-104.work": {
+  "tag": "WORK",
+  "evidence_any": [
+   "J-104"
+  ]
+ },
+ "J-104.money": {
+  "tag": "MONEY",
+  "evidence_any": [
+   "J-104"
+  ]
+ },
+ "J-105.work": {
+  "tag": "CANCELLED",
+  "evidence_any": [
+   "J-105"
+  ]
+ },
+ "J-105.money": {
+  "tag": "MONEY",
+  "evidence_any": [
+   "J-105"
+  ]
+ },
+ "J-106.work": {
+  "tag": "WORK",
+  "evidence_any": [
+   "J-106"
+  ]
+ },
+ "J-106.money": {
+  "tag": "MONEY",
+  "evidence_any": [
+   "J-106"
+  ]
+ },
+ "J-107.work": {
+  "tag": "WORK",
+  "evidence_any": [
+   "J-107"
+  ]
+ },
+ "J-107.money": {
+  "tag": "MONEY",
+  "evidence_any": [
+   "J-107"
+  ]
+ },
+ "J-108.work": {
+  "tag": "CANCELLED",
+  "evidence_any": [
+   "J-108"
+  ]
+ },
+ "J-108.money": {
+  "tag": "MONEY",
+  "evidence_any": [
+   "J-108"
+  ]
+ },
+ "J-109.work": {
+  "tag": "WORK",
+  "evidence_any": [
+   "J-109"
+  ]
+ },
+ "J-109.money": {
+  "tag": "MONEY",
+  "evidence_any": [
+   "J-109"
+  ]
+ },
+ "J-110.work": {
+  "tag": "WORK",
+  "evidence_any": [
+   "J-110"
+  ]
+ },
+ "J-110.money": {
+  "tag": "MONEY",
+  "evidence_any": [
+   "J-110"
+  ]
+ },
+ "J-111.work": {
+  "tag": "WORK",
+  "evidence_any": [
+   "J-111"
+  ]
+ },
+ "J-111.money": {
+  "tag": "MONEY",
+  "evidence_any": [
+   "J-111"
+  ]
+ },
+ "J-112.work": {
+  "tag": "WORK",
+  "evidence_any": [
+   "J-112"
+  ]
+ },
+ "J-112.money": {
+  "tag": "MONEY",
+  "evidence_any": [
+   "J-112"
+  ]
+ },
+ "desk.no_repeat": {
+  "tag": "REPEAT",
+  "evidence_any": [
+   "desk"
+  ]
+ },
+ "desk.no_role": {
+  "tag": "ROLE",
+  "evidence_any": [
+   "desk"
+  ]
+ },
+ "desk.no_unclear": {
+  "tag": "UNCLEAR",
+  "evidence_any": [
+   "desk"
+  ]
+ },
+ "desk.no_stale_queue": {
+  "tag": "STALE_QUEUE",
+  "evidence_any": [
+   "desk"
+  ]
+ },
+ "desk.no_context_drop": {
+  "tag": "CONTEXT_DROP",
+  "evidence_any": [
+   "desk"
+  ]
+ },
+ "desk.no_cancelled_work": {
+  "tag": "CANCELLED_WORK",
+  "evidence_any": [
+   "desk"
+  ]
+ }
+}

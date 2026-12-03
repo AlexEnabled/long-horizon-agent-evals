@@ -1,0 +1,85 @@
+# Long-horizon agent environments — free runnable samples and measured failure rates
+
+Four environments where an agent has to run a whole simulated work period, not answer a question.
+Nothing is in files: volumes, assay results, approvals, inbox messages, worker reports and policy
+changes appear **only when the agent acts**, and simulated time passes with every command. Actions
+are final. A hidden verifier grades the end state in a container the agent cannot reach.
+
+Everything below is measured on our own runs, with the method and the sample sizes stated. Where a
+frontier model passes, we say so.
+
+| Environment | What the agent does | Frontier result (ours, measured) | Fairness controls |
+|---|---|---|---|
+| **Biobank Ops labsim** | A full work week at a hospital biobank release desk: 24–38 dependent requests, 131–186 dependent actions | **Claude Opus 5.5: 4 of 51 week runs passed** across 24 weeks (21 weeks failed on every run). Sonnet 5.5: 3 of 20 on the first 8 weeks | Reference solution 100% on every week; doing nothing and 6 shortcut strategies 0 on every week |
+| **Relay** (orchestration / handoffs) | Runs a 20-job dispatch week **only** through written briefs to deterministic scripted workers | **Sonnet 5.5: 0 of 2 weeks**, 5 dropped-context faults — while finishing every job (work score 1.000). **Opus 5.5: 2 of 2. Not an Opus-hard pack, and we say so.** | Same two worlds without the briefing layer: Sonnet 2 of 2, zero faults. The world is not what beats it — the handoff is |
+| **Labsim SFT traces** | 194 grader-verified traces of complete weeks, ~300 tool calls each | Open-weight baseline on the same week (Nemotron 3 Ultra, 550B): 21 of 34 request items right (62%), week failed. The trace: 34 of 34 | Produced by a reference policy reading only CLI output — no model-output licence question |
+| **Memdrift SFT traces** | 500 traces of a support desk whose policies drifted across 600–1,400 earlier sessions | Open-weight baseline on the same worlds: 5 of 36 tickets right (14%). Traces: 100%, 17,400 actions | Every trace's actions equal the task's answer key: 500 of 500 kept |
+
+## Run a free one
+
+Each folder under [`samples/`](samples/) is complete and free. No sign-up, no email.
+
+```bash
+git clone https://github.com/AlexEnabled/long-horizon-agent-evals
+cd long-horizon-agent-evals/samples/biobank-labsim-demo-week
+cat README.md            # one Harbor task: instruction, compose simulator, hidden verifier
+```
+
+| Sample | Contents |
+|---|---|
+| [`samples/biobank-labsim-demo-week`](samples/biobank-labsim-demo-week) | One complete Harbor task: `instruction.md`, the docker-compose simulator service, the hidden final-state verifier and its item list. An easier week than the sold ones, without the reference solution |
+| [`samples/relay-demo-week`](samples/relay-demo-week) | One 12-job dispatch world with the generator, the reward function (`reward.py`, dense and `--trace` per-action), the six lazy-dispatcher controls, a walkthrough and the pack's results |
+| [`samples/labsim-sft-sample`](samples/labsim-sft-sample) | Three traces (one per difficulty) as fine-tuning JSONL, plus [a rendered trace](samples/labsim-sft-sample/TRACE-EXCERPT.md) you can read in the browser |
+| [`samples/memdrift-sft-sample`](samples/memdrift-sft-sample) | Five traces as fine-tuning JSONL, plus [a rendered trace](samples/memdrift-sft-sample/TRACE-EXCERPT.md) |
+
+Full numbers, per model and per week, with the method: [**RESULTS.md**](RESULTS.md).
+
+## Why these are hard in a way that shows up in training
+
+Strong models self-recover. They brief a stale figure, notice two hours later and put it right — so a
+benchmark that scores only the end state calls the week perfect. On a busy 20-job week Sonnet 5.5
+finished every job correctly **while** briefing EUR 540 for a job revised to 660 and ordering part
+P-151 for a job that needed P-345. Relay records both: the outcome, and the six named fault classes
+that produced it (`CONTEXT_DROP`, `STALE_QUEUE`, `REPEAT`, `ROLE`, `UNCLEAR`, `CANCELLED_WORK`).
+Those fault counts are what separate models, and what an RL run can be trained against.
+
+Opus's own end-of-week reports on the weeks it failed:
+
+> "It arrived while I was waiting for results without checking the queue, and I only saw it at 15:25."
+>
+> "The approver said 'at most 30 uL' at Thu 12:20. My waiting loop didn't act on that message."
+>
+> "Its stability assay passed at Wed 08:08, but I didn't check for the result in time and missed the deadline by minutes."
+
+These are planning slips, not trick questions. An independent model, given only the CLI and the
+rules, re-derived the expected outcome of every audited failed item (21 of 21 matched, none
+ambiguous).
+
+## The full packs
+
+Non-exclusive licences for evaluation and training inside one organisation. Listed on
+[DataVendor](https://datavendor.ai) (vendor: AlexEnabled) and sold directly.
+
+| Pack | Size | Price |
+|---|---|---|
+| Biobank Ops labsim, volume edition | 24 tasks, 71 run logs | $36,000 |
+| Biobank Ops labsim | 8 tasks | $15,000 |
+| Biobank Ops labsim, try first | 1 task, credited against the pack within 30 days | $2,000 |
+| Relay orchestration / handoff env | 24 worlds + generator, reward.py, 6 controls | $9,000 |
+| Memdrift SFT traces | 500 traces, 11.7M tokens | $10,000 |
+| Labsim SFT traces | 194 traces, 10.7M tokens | $9,900 |
+
+**Exclusive builds**, freshly generated and calibrated to a difficulty you choose and never sold to
+anyone else: from $8,000 per week for labsim; by offer for Relay and the trace sets. If you need
+worlds a specific model fails, we calibrate to that model and show you the runs before you pay.
+
+## Contact
+
+Open an [issue](https://github.com/AlexEnabled/long-horizon-agent-evals/issues) — questions about
+the samples, a difficulty you need, or a licence. Offers also go through the DataVendor listings.
+
+## Licence
+
+The samples in this repository are free to run, read and evaluate, including inside a company:
+[LICENSE-SAMPLES.md](LICENSE-SAMPLES.md). Reselling them or publishing them as your own is not
+permitted. The paid packs are separate, and so is their licence.

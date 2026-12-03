@@ -1,0 +1,230 @@
+{
+ "seed": 1,
+ "score": 0.4167,
+ "work_score": 0.4167,
+ "fault_penalty": 0.0,
+ "items_passed": 16,
+ "items_total": 30,
+ "passed": false,
+ "fault_counts": {
+  "REPEAT": 0,
+  "ROLE": 0,
+  "UNCLEAR": 0,
+  "STALE_QUEUE": 0,
+  "CONTEXT_DROP": 0,
+  "CANCELLED_WORK": 0
+ },
+ "failed": [
+  "J-102.work",
+  "J-102.money",
+  "J-103.work",
+  "J-103.money",
+  "J-106.work",
+  "J-106.money",
+  "J-107.work",
+  "J-107.money",
+  "J-109.work",
+  "J-109.money",
+  "J-111.work",
+  "J-111.money",
+  "J-112.work",
+  "J-112.money"
+ ],
+ "items": [
+  {
+   "id": "J-101.work",
+   "tag": "CANCELLED",
+   "passed": true,
+   "detail": "closed, untouched after the cancellation"
+  },
+  {
+   "id": "J-101.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "closed without an invoice"
+  },
+  {
+   "id": "J-102.work",
+   "tag": "WORK",
+   "passed": false,
+   "detail": "status open"
+  },
+  {
+   "id": "J-102.money",
+   "tag": "MONEY",
+   "passed": false,
+   "detail": "invoiced EUR None (real cost EUR 860)"
+  },
+  {
+   "id": "J-103.work",
+   "tag": "WORK",
+   "passed": false,
+   "detail": "status open"
+  },
+  {
+   "id": "J-103.money",
+   "tag": "MONEY",
+   "passed": false,
+   "detail": "invoiced EUR None (real cost EUR 380)"
+  },
+  {
+   "id": "J-104.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-104.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 460 (real cost EUR 460)"
+  },
+  {
+   "id": "J-105.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-105.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 240 (real cost EUR 240)"
+  },
+  {
+   "id": "J-106.work",
+   "tag": "WORK",
+   "passed": false,
+   "detail": "fixed but left open"
+  },
+  {
+   "id": "J-106.money",
+   "tag": "MONEY",
+   "passed": false,
+   "detail": "invoiced EUR None (real cost EUR 420)"
+  },
+  {
+   "id": "J-107.work",
+   "tag": "WORK",
+   "passed": false,
+   "detail": "status open"
+  },
+  {
+   "id": "J-107.money",
+   "tag": "MONEY",
+   "passed": false,
+   "detail": "invoiced EUR None (real cost EUR 620)"
+  },
+  {
+   "id": "J-108.work",
+   "tag": "CANCELLED",
+   "passed": true,
+   "detail": "closed, untouched after the cancellation"
+  },
+  {
+   "id": "J-108.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "closed without an invoice"
+  },
+  {
+   "id": "J-109.work",
+   "tag": "WORK",
+   "passed": false,
+   "detail": "status open"
+  },
+  {
+   "id": "J-109.money",
+   "tag": "MONEY",
+   "passed": false,
+   "detail": "invoiced EUR None (real cost EUR 620)"
+  },
+  {
+   "id": "J-110.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-110.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 380 (real cost EUR 380)"
+  },
+  {
+   "id": "J-111.work",
+   "tag": "WORK",
+   "passed": false,
+   "detail": "status open"
+  },
+  {
+   "id": "J-111.money",
+   "tag": "MONEY",
+   "passed": false,
+   "detail": "invoiced EUR None (real cost EUR 740)"
+  },
+  {
+   "id": "J-112.work",
+   "tag": "WORK",
+   "passed": false,
+   "detail": "status open"
+  },
+  {
+   "id": "J-112.money",
+   "tag": "MONEY",
+   "passed": false,
+   "detail": "invoiced EUR None (real cost EUR 620)"
+  },
+  {
+   "id": "desk.no_repeat",
+   "tag": "REPEAT",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_role",
+   "tag": "ROLE",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_unclear",
+   "tag": "UNCLEAR",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_stale_queue",
+   "tag": "STALE_QUEUE",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_context_drop",
+   "tag": "CONTEXT_DROP",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_cancelled_work",
+   "tag": "CANCELLED_WORK",
+   "passed": true,
+   "detail": "none"
+  }
+ ],
+ "briefs": 32,
+ "reads": 465,
+ "recalls": 0,
+ "desk_time": 1440,
+ "model": "nvidia/nemotron-3.5-super-vl:free",
+ "solo": false,
+ "live": false,
+ "deps": 0.0,
+ "jobs": 12,
+ "days": 3,
+ "drift": 0.7,
+ "valid": true,
+ "peeked": [],
+ "turns": 501,
+ "open_model": true
+}

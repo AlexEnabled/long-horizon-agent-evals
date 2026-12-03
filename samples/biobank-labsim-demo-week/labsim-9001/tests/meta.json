@@ -1,0 +1,31 @@
+{
+ "seed": 9001,
+ "depth": 1.2,
+ "requests": 22,
+ "ref_calls": 631,
+ "ref_actions": 126,
+ "kinds": [
+  "pivot_amount",
+  "appr_cap",
+  "mta",
+  "stale_early",
+  "appr_denied",
+  "conflict_lo",
+  "appr_ok",
+  "both_tight",
+  "pivot_cancel",
+  "conflict_hi",
+  "conflict_lo",
+  "limit",
+  "flag_pass",
+  "conflict_hi",
+  "external",
+  "appr_cap",
+  "external",
+  "stale",
+  "flag_fail",
+  "alarm",
+  "external",
+  "plain"
+ ]
+}

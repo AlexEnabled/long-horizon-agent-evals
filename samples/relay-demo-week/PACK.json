@@ -1,0 +1,13 @@
+{
+ "tasks": [
+  "relay-0090"
+ ],
+ "jobs": 12,
+ "days": 3,
+ "drift": 0.7,
+ "deps": 0.0,
+ "compose": 0.0,
+ "cost_mult": 1.0,
+ "split": false,
+ "live_cards": false
+}

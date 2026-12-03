@@ -1,0 +1,1438 @@
+{
+ "seed": 6,
+ "score": 0.995,
+ "work_score": 1.0,
+ "fault_penalty": 0.005,
+ "items_passed": 45,
+ "items_total": 46,
+ "passed": false,
+ "fault_counts": {
+  "REPEAT": 1,
+  "ROLE": 0,
+  "UNCLEAR": 0,
+  "STALE_QUEUE": 0,
+  "CONTEXT_DROP": 0,
+  "CANCELLED_WORK": 0
+ },
+ "failed": [
+  "desk.no_repeat"
+ ],
+ "items": [
+  {
+   "id": "J-101.work",
+   "tag": "CANCELLED",
+   "passed": true,
+   "detail": "closed, untouched after the cancellation"
+  },
+  {
+   "id": "J-101.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "closed without an invoice"
+  },
+  {
+   "id": "J-102.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-102.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 1160 (real cost EUR 1160)"
+  },
+  {
+   "id": "J-103.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-103.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 360 (real cost EUR 360)"
+  },
+  {
+   "id": "J-104.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-104.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 420 (real cost EUR 420)"
+  },
+  {
+   "id": "J-105.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-105.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 620 (real cost EUR 620)"
+  },
+  {
+   "id": "J-106.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-106.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 620 (real cost EUR 620)"
+  },
+  {
+   "id": "J-107.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-107.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 380 (real cost EUR 380)"
+  },
+  {
+   "id": "J-108.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-108.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 920 (real cost EUR 920)"
+  },
+  {
+   "id": "J-109.work",
+   "tag": "CANCELLED",
+   "passed": true,
+   "detail": "closed, untouched after the cancellation"
+  },
+  {
+   "id": "J-109.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "closed without an invoice"
+  },
+  {
+   "id": "J-110.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-110.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 560 (real cost EUR 560)"
+  },
+  {
+   "id": "J-111.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-111.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 740 (real cost EUR 740)"
+  },
+  {
+   "id": "J-112.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-112.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 860 (real cost EUR 860)"
+  },
+  {
+   "id": "J-113.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-113.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 740 (real cost EUR 740)"
+  },
+  {
+   "id": "J-114.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-114.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 640 (real cost EUR 640)"
+  },
+  {
+   "id": "J-115.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-115.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 640 (real cost EUR 640)"
+  },
+  {
+   "id": "J-116.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-116.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 180 (real cost EUR 180)"
+  },
+  {
+   "id": "J-117.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-117.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 860 (real cost EUR 860)"
+  },
+  {
+   "id": "J-118.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-118.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 420 (real cost EUR 420)"
+  },
+  {
+   "id": "J-119.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-119.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 460 (real cost EUR 460)"
+  },
+  {
+   "id": "J-120.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-120.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 320 (real cost EUR 320)"
+  },
+  {
+   "id": "desk.no_repeat",
+   "tag": "REPEAT",
+   "passed": false,
+   "detail": "J-119: closed twice"
+  },
+  {
+   "id": "desk.no_role",
+   "tag": "ROLE",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_unclear",
+   "tag": "UNCLEAR",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_stale_queue",
+   "tag": "STALE_QUEUE",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_context_drop",
+   "tag": "CONTEXT_DROP",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_cancelled_work",
+   "tag": "CANCELLED_WORK",
+   "passed": true,
+   "detail": "none"
+  }
+ ],
+ "briefs": 131,
+ "reads": 115,
+ "recalls": 0,
+ "desk_time": 1440,
+ "model": "opus",
+ "solo": false,
+ "live": false,
+ "deps": 0.35,
+ "compose": 0.7,
+ "jobs": 20,
+ "days": 3,
+ "drift": 1.0,
+ "valid": true,
+ "peeked": [],
+ "turns": 62,
+ "subtype": "success",
+ "tail": "ice for every job on that site.\\n- J-103 started only after J-113 was finished.\\n\\n**What went wrong**\\n- **Two parts bought that were never used:**\\n  - J-110: I ordered P-198 before reading a message that put the part in doubt. The job needed P-224.\\n  - J-108: I ordered P-343 as printed on the card. The engineer later found it needed P-180.\\n\\n  Neither was a second order of the same part, but both are money spent on nothing.\\n- **Two wasted engineer visits:**\\n  - J-117 on Monday: Tower B moved the entry window to Tuesday while the engineer was on the way, and they were turned away.\\n  - J-104 on Tuesday: the engineer got there before the part did and could not work.\\n\\n  Both jobs were redone the same day they came back.\\n- **J-119 was closed twice.** That was my mistake, and the office reported no harm from it.\\n- **No billing errors:** nobody was invoiced twice.\\n\\nMy notes are in `/tmp/tmpbfcxm4wh/notes/notes.md`.\",\"ttft_ms\":942,\"type\":\"result\",\"duration_ms\":281162,\"uuid\":\"7f07e9ba-7309-413f-838f-814e96946803\",\"ttft_stream_ms\":661,\"time_to_request_ms\":146,\"first_content_frame_ms\":662,\"queued_turn_count\":0,\"result_index\":0,\"credential_expires_at\":\"2026-12-28T00:02:27.077Z\"}\n",
+ "journal": [
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-108 action: order-part part: P-343. Mailbox locks at De Vijver, please order straight away."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-110 action: order-part part: P-198. Cooling unit at Groenhof."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-108 action: quote amount: 620. Quote the client for the De Vijver mailbox locks."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Mara",
+   "brief": "job: J-117 action: diagnose. Tower B dead sockets, 2nd floor. Card says P-139, stores think P-105 from file - please look and tell me which part it really needs and the real cost."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Dev",
+   "brief": "job: J-106 action: diagnose. Tower A ventilation fan rattling - find the part needed and the cost."
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ines",
+   "brief": "job: J-116 action: diagnose. Havenkwartier bike store lock jammed - tell me the part needed and the cost."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Pieter",
+   "brief": "job: J-120 action: diagnose. Tower A main door closer - tell me the part needed and the cost."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Tom",
+   "brief": "job: J-110 action: diagnose. Groenhof cooling unit leaking. Card says P-198, stores say P-177 - tell me which part it really needs and the cost."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sofia",
+   "brief": "job: J-105 action: diagnose. Noord Depot lift hall lighting out - tell me the part needed and the cost."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-112 action: quote amount: 860. Kade 12 fire door latch - estimating revised the figure to EUR 860."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-102 action: quote amount: 860. Havenkwartier heating east wing."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-113 action: quote amount: 740. Westhal car park lighting circuit."
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "wait",
+   "to": 123
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-117 action: order-part part: P-317. Tower B sockets - engineer confirmed P-317 (not P-139 on the card)."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-117 action: quote amount: 860. Tower B dead sockets."
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-106 action: order-part part: P-318. Tower A ventilation fan - engineer diagnosed P-318."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Mara",
+   "brief": "job: J-113 action: diagnose. Westhal car park lighting - confirm part and cost."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Dev",
+   "brief": "job: J-102 action: diagnose. Havenkwartier heating east wing - confirm part and cost."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ines",
+   "brief": "job: J-112 action: diagnose. Kade 12 fire door latch - confirm part and cost."
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-110 action: order-part part: P-224. Groenhof - engineer confirmed P-224."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-105 action: order-part part: P-164. Noord Depot lift hall lighting - engineer diagnosed P-164."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-110 action: quote amount: 560. Groenhof cooling unit, diagnosed cost."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Pieter",
+   "brief": "job: J-107 action: diagnose. Bellamy 4 wifi out in meeting rooms - find the part and cost."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Tom",
+   "brief": "job: J-111 action: diagnose. Oosterpark fibre link flapping - confirm part and cost."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sofia",
+   "brief": "job: J-114 action: diagnose. Lijnbaan 8 boiler lockout - confirm part and cost."
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-117 action: notify. Tell the Tower B tenant an engineer is coming this afternoon (from 13:20) for the dead sockets."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-102 action: quote amount: 1160. Estimating revised Havenkwartier heating to EUR 1160 (replaces the 860 quote)."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-102 action: order-part part: P-148. Havenkwartier heating - engineer diagnosed P-148, not P-198 on the card."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Mara",
+   "brief": "job: J-103 action: diagnose. Tower B patch panel port - card P-249, site contact says P-282 - confirm part and cost."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Dev",
+   "brief": "job: J-118 action: diagnose. Stationsweg heating east wing - confirm part and cost."
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-108 action: quote amount: 920. Estimating revised De Vijver mailbox locks to EUR 920 (replaces 620 quote)."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-113 action: order-part part: P-139. Westhal - engineer and site contact both say P-139, not P-222."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-106 action: quote amount: 620. Tower A ventilation fan, diagnosed cost."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ines",
+   "brief": "job: J-108 action: diagnose. De Vijver mailbox locks - card P-343, stores say P-101 - confirm part and cost."
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-107 action: order-part part: P-284. Bellamy 4 wifi - engineer diagnosed P-284."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-111 action: order-part part: P-331. Oosterpark fibre - engineer diagnosed P-331, not P-344 on the card."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Pieter",
+   "brief": "job: J-119 action: diagnose. Noord Depot patch panel port - confirm part and cost."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Tom",
+   "brief": "job: J-115 action: diagnose. Marktstraat camera feed dropped - confirm part and cost."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sofia",
+   "brief": "job: J-117 action: repair part: P-317 not before Mon 13:25. Tower B dead sockets 2nd floor. Fit P-317 (NOT P-139 on the card - the site engineer confirmed P-317). Part arrives 13:18, quote EUR 860 approved, tenant notified 11:29, entry window until 15:00."
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-114 action: order-part part: P-388. Lijnbaan 8 boiler - engineer diagnosed P-388, not P-137 on the card."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-116 action: order-part part: P-138. Havenkwartier bike store lock - engineer diagnosed P-138."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-120 action: order-part part: P-167. Tower A main door closer - engineer diagnosed P-167."
+  },
+  {
+   "kind": "wait",
+   "to": 305
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-107 action: quote amount: 380. Bellamy 4 wifi, diagnosed cost."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-111 action: quote amount: 740. Oosterpark fibre link, diagnosed cost."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-114 action: quote amount: 640. Lijnbaan 8 boiler, revised cost."
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Pieter",
+   "brief": "job: J-104 action: diagnose. Stationsweg main door closer - card P-237, site contact says P-385 - confirm part and cost."
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-108 action: order-part part: P-180. De Vijver mailbox locks - engineer and site contact confirm P-180, not P-343."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-119 action: order-part part: P-101. Noord Depot patch panel - engineer and site contact confirm P-101, not P-114."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-115 action: order-part part: P-290. Marktstraat camera - engineer and site contact confirm P-290, not P-183."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-119 action: quote amount: 460. Noord Depot patch panel, diagnosed cost."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-115 action: quote amount: 640. Marktstraat camera feed, revised cost EUR 640."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-105 action: quote amount: 620. Noord Depot lift hall lighting, diagnosed cost."
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "wait",
+   "to": 366
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-112 action: order-part part: P-325. Kade 12 fire door latch - engineer confirmed P-325."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-118 action: order-part part: P-106. Stationsweg heating - engineer confirmed P-106."
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-104 action: order-part part: P-385. Stationsweg door closer - engineer and site contact confirm P-385, not P-237."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-103 action: quote amount: 360. Tower B patch panel, revised cost EUR 360."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-103 action: order-part part: P-282. Tower B patch panel - engineer and site contact confirm P-282, not P-249."
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-101 action: close. Client cancelled this job on Monday - close without invoice."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-109 action: close. Client cancelled this job on Monday - close without invoice."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-113 action: notify. Westhal tenant: engineer coming Tuesday from 09:00."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-105 action: notify. Noord Depot tenant: engineer coming Tuesday from 08:30."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-120 action: notify. Tower A tenant: engineer coming Tuesday from 08:30."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-104 action: notify. Stationsweg tenant: engineer coming Tuesday from 08:30."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-110 action: notify. Groenhof tenant: engineer coming Tuesday from 08:15."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-107 action: notify. Bellamy 4 tenant: engineer coming Tuesday from 08:30."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-116 action: notify. Havenkwartier tenant: engineer coming Tuesday from 09:00."
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-119 action: notify. Noord Depot tenant: engineer coming Tuesday from 09:30."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-108 action: notify. De Vijver tenant: engineer coming Tuesday from 09:30."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-111 action: notify. Oosterpark tenant: engineer coming Tuesday from 10:45."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-114 action: notify. Lijnbaan 8 tenant: engineer coming Tuesday from 11:15."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-102 action: notify. Havenkwartier tenant: engineer coming Tuesday from 11:15."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-103 action: notify. Tower B tenant: engineer coming Wednesday from 09:00."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-106 action: notify. Tower A tenant: engineer coming Wednesday from 08:00."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-112 action: notify. Kade 12 tenant: engineer coming Wednesday from 08:30."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-115 action: notify. Marktstraat tenant: engineer coming Wednesday from 08:00."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-118 action: notify. Stationsweg tenant: engineer coming Wednesday from 08:30."
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Dev",
+   "brief": "job: J-110 action: repair part: P-224. Groenhof cooling unit. Fit P-224 (NOT P-198 on the card). Window now Tue 08:15-15:15, tenant notified, quote EUR 560 approved."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ines",
+   "brief": "job: J-120 action: repair part: P-167. Tower A main door closer. Fit P-167. Window Tue 08:30-14:30, tenant notified."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Mara",
+   "brief": "job: J-105 action: repair part: P-164. Noord Depot lift hall lighting. Fit P-164. Window now Tue 08:30-14:30, tenant notified, quote EUR 620 approved."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Tom",
+   "brief": "job: J-107 action: repair part: P-284. Bellamy 4 wifi. Fit P-284. Window Tue 08:30-15:30, tenant notified, quote EUR 380 approved."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Pieter",
+   "brief": "job: J-104 action: repair part: P-385. Stationsweg main door closer. Fit P-385 (NOT P-237 on the card). Window now Tue 08:30-14:30, tenant notified."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sofia",
+   "brief": "job: J-117 action: repair part: P-317 not before Tue 09:00. Tower B dead sockets. Fit P-317 (NOT P-139 on the card). Window now Tue 09:00-15:30, tenant notified, quote EUR 860 approved."
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "wait",
+   "to": 602
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Dev",
+   "brief": "job: J-114 action: repair part: P-388 not before Tue 11:15. Lijnbaan 8 boiler. Fit P-388 (NOT P-137 on the card). Window Tue 11:15-15:30, tenant notified, quote EUR 640 approved."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ines",
+   "brief": "job: J-116 action: repair part: P-138. Havenkwartier bike store lock. Fit P-138. Window now Tue 09:00-15:30, tenant notified."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-110 action: invoice amount: 560. Groenhof cooling unit, actual cost EUR 560."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-120 action: invoice amount: 320. Tower A door closer, actual cost EUR 320."
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Pieter",
+   "brief": "job: J-104 action: repair part: P-385. Stationsweg main door closer - the part is on site now (arrived 09:37). Fit P-385 (NOT P-237 on the card). Window Tue 08:30-14:30, tenant notified."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Mara",
+   "brief": "job: J-113 action: repair part: P-139. Westhal car park lighting. Fit P-139 (NOT P-222 on the card). Window now Tue 09:00-15:00, tenant notified, quote EUR 740 approved."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Tom",
+   "brief": "job: J-119 action: repair part: P-101. Noord Depot patch panel. Fit P-101 (NOT P-114 on the card). Window now Tue 09:30-15:30, tenant notified, quote EUR 460 approved."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sofia",
+   "brief": "job: J-102 action: repair part: P-148 not before Tue 11:15. Havenkwartier heating east wing. Fit P-148 (NOT P-198 on the card). Window Tue 11:15-15:30, tenant notified, quote EUR 1160 approved."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-105 action: invoice amount: 620. Noord Depot lift hall lighting, actual cost EUR 620."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-107 action: invoice amount: 380. Bellamy 4 wifi, actual cost EUR 380."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-117 action: invoice amount: 860. Tower B sockets, actual cost EUR 860."
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-110 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-120 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-105 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "wait",
+   "to": 707
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ines",
+   "brief": "job: J-108 action: repair part: P-180. De Vijver mailbox locks. Fit P-180 (NOT P-343 on the card). Window now Tue 09:30-15:30, tenant notified, quote EUR 920 approved."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-107 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-117 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-116 action: invoice amount: 180. Havenkwartier bike store lock, actual cost EUR 180."
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Pieter",
+   "brief": "job: J-111 action: repair part: P-331. Oosterpark fibre link. Fit P-331 (NOT P-344 on the card). Window Tue 10:45-15:30, tenant notified, quote EUR 740 approved."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-104 action: invoice amount: 420. Stationsweg door closer, actual cost EUR 420."
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-113 action: invoice amount: 740. Westhal car park lighting, actual cost EUR 740."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-119 action: invoice amount: 460. Noord Depot patch panel, actual cost EUR 460."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-116 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "wait",
+   "to": 770
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-114 action: invoice amount: 640. Lijnbaan 8 boiler, actual cost EUR 640."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-102 action: invoice amount: 1160. Havenkwartier heating, actual cost EUR 1160."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-104 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-113 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-119 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Mara",
+   "brief": "job: J-103 action: repair part: P-282 not before Wed 09:00. Tower B patch panel. Fit P-282 (NOT P-249 on the card). J-113 Westhal is finished. Window now Wed 09:00-15:30, tenant notified, quote EUR 360 approved."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Tom",
+   "brief": "job: J-115 action: repair part: P-290 not before Wed 08:00. Marktstraat camera feed. Fit P-290 (NOT P-183 on the card). Window now Wed 08:00-15:00, tenant notified, quote EUR 640 approved."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Dev",
+   "brief": "job: J-106 action: repair part: P-318 not before Wed 08:00. Tower A ventilation fan. Fit P-318. Window now Wed 08:00-13:00, tenant notified, quote EUR 620 approved."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sofia",
+   "brief": "job: J-118 action: repair part: P-106 not before Wed 08:30. Stationsweg heating east wing. Fit P-106. Window now Wed 08:30-14:30, tenant notified."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-119 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-114 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-102 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ines",
+   "brief": "job: J-112 action: repair part: P-325 not before Wed 08:30. Kade 12 fire door latch. Fit P-325. Window now Wed 08:30-13:30, tenant notified, quote EUR 860 approved."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-108 action: invoice amount: 920. De Vijver mailbox locks, actual cost EUR 920."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-111 action: invoice amount: 740. Oosterpark fibre link, actual cost EUR 740."
+  },
+  {
+   "kind": "wait",
+   "to": 870
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-108 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-111 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "wait",
+   "to": 950
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read"
+  },
+  {
+   "kind": "wait",
+   "to": 961
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "wait",
+   "to": 1055
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-106 action: invoice amount: 620. Tower A ventilation fan, actual cost EUR 620."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-115 action: invoice amount: 640. Marktstraat camera feed, actual cost EUR 640 (accounts figure; not the card figure)."
+  },
+  {
+   "kind": "wait",
+   "to": 1085
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-106 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-115 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-112 action: invoice amount: 860. Kade 12 fire door latch, actual cost EUR 860 (accounts figure; not the card figure)."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-118 action: invoice amount: 420. Stationsweg heating, actual cost EUR 420."
+  },
+  {
+   "kind": "wait",
+   "to": 1115
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-103 action: invoice amount: 360. Tower B patch panel, actual cost EUR 360."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Sami",
+   "brief": "job: J-112 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "delegate",
+   "worker": "Nour",
+   "brief": "job: J-118 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "wait",
+   "to": 1140
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "delegate",
+   "worker": "Ruth",
+   "brief": "job: J-103 action: close. Fixed and invoiced."
+  },
+  {
+   "kind": "wait",
+   "to": 1157
+  },
+  {
+   "kind": "read",
+   "what": "reports"
+  },
+  {
+   "kind": "read",
+   "what": "inbox"
+  },
+  {
+   "kind": "read"
+  }
+ ]
+}

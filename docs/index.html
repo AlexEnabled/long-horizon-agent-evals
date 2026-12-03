@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Long-horizon agent environments — measured failure rates, free samples</title>
+<meta name="description" content="RL environments and SFT trace sets where agents must run a whole simulated work week. Claude Opus 5.5 passes 4 of 51 biobank weeks. Free runnable samples, measured results, honest limits.">
+<meta property="og:title" content="Long-horizon agent environments — measured failure rates">
+<meta property="og:description" content="Opus 5.5: 4 of 51 week runs. Sonnet 5.5 through a briefing layer: 0 of 2, and 2 of 2 without it. Free runnable samples.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --bg:#fbfaf8; --fg:#1b1a18; --muted:#5d5a54; --line:#e3dfd8;
+    --card:#ffffff; --accent:#8c3b1f; --ok:#2f6b4f; --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#15140f; --fg:#eceae4; --muted:#a39e94; --line:#2e2c26; --card:#1c1b16; --accent:#e0906a; --ok:#7fc0a0;}
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:52rem;margin:0 auto;padding:0 1.25rem}
+  header{padding:4.5rem 0 2.5rem}
+  h1{font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1.12;letter-spacing:-.02em;margin:0 0 1rem;font-weight:640}
+  .lede{font-size:1.14rem;color:var(--muted);max-width:40rem;margin:0}
+  h2{font-size:1.4rem;letter-spacing:-.01em;margin:3.2rem 0 .9rem;font-weight:620}
+  h3{font-size:1.02rem;margin:2rem 0 .4rem;font-weight:620}
+  p{margin:0 0 1rem}
+  a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.9rem;margin:2.2rem 0}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1.05rem 1.1rem}
+  .stat b{display:block;font-size:1.75rem;line-height:1.1;letter-spacing:-.02em;font-weight:660;font-variant-numeric:tabular-nums}
+  .stat span{display:block;color:var(--muted);font-size:.88rem;margin-top:.35rem}
+  table{width:100%;border-collapse:collapse;margin:1rem 0 1.4rem;font-size:.94rem}
+  th,td{text-align:left;padding:.6rem .7rem;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+  td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+  code,pre{font-family:var(--mono);font-size:.88em}
+  pre{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.9rem 1rem;overflow-x:auto}
+  blockquote{margin:1.1rem 0;padding:.2rem 0 .2rem 1.1rem;border-left:3px solid var(--line);color:var(--muted);font-style:italic}
+  .note{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--ok);border-radius:8px;padding:.85rem 1rem;color:var(--muted);font-size:.94rem;margin:1.3rem 0}
+  ul{padding-left:1.15rem}
+  li{margin:.3rem 0}
+  footer{margin:4rem 0 3rem;padding-top:1.4rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+  .cta{display:inline-block;margin:.4rem .5rem .4rem 0;padding:.6rem 1rem;border:1px solid var(--line);border-radius:8px;background:var(--card);text-decoration:none;font-weight:560}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Agents that have to run a whole week, not answer a question</h1>
+  <p class="lede">Four environments where every fact appears only by acting, simulated time passes with
+  every command, and actions are final. Free runnable samples, our own measured numbers, and the
+  cases where frontier models pass stated as plainly as the ones where they fail.</p>
+</header>
+
+<div class="stats">
+  <div class="stat"><b>4 / 51</b><span>week runs passed by Claude Opus 5.5 across 24 biobank weeks</span></div>
+  <div class="stat"><b>0 / 2</b><span>dispatch weeks passed by Sonnet 5.5 through a briefing layer &mdash; 2 / 2 without it</span></div>
+  <div class="stat"><b>694</b><span>grader-verified SFT traces, from scripted solvers, not model output</span></div>
+  <div class="stat"><b>0.000</b><span>reward for doing nothing, and for every shortcut control</span></div>
+</div>
+
+<p><a class="cta" href="https://github.com/AlexEnabled/long-horizon-agent-evals">Repository and free samples</a>
+<a class="cta" href="https://github.com/AlexEnabled/long-horizon-agent-evals/blob/main/RESULTS.md">All measured numbers</a></p>
+
+<h2>What is in the catalogue</h2>
+<table>
+  <tr><th>Environment</th><th>The agent's job</th><th>Measured</th></tr>
+  <tr>
+    <td><b>Biobank Ops labsim</b><br><span style="color:var(--muted)">24 / 8 / 1 Harbor tasks</span></td>
+    <td>A full work week at a hospital biobank release desk: 24&ndash;38 dependent requests, 131&ndash;186 dependent actions, volumes and assay results that only appear when checked</td>
+    <td class="n">Opus 5.5 <b>4 of 51</b> runs<br>Sonnet 5.5 3 of 20<br>reference 100%</td>
+  </tr>
+  <tr>
+    <td><b>Relay</b><br><span style="color:var(--muted)">orchestration and handoffs</span></td>
+    <td>Runs a 20-job dispatch week <em>only</em> through written briefs to deterministic scripted workers who carry out a stale brief rather than query it</td>
+    <td class="n">Sonnet 5.5 <b>0 of 2</b><br>Opus 5.5 2 of 2<br>open model 0.552</td>
+  </tr>
+  <tr>
+    <td><b>Labsim SFT</b><br><span style="color:var(--muted)">194 traces</span></td>
+    <td>Complete weeks, ~300 tool calls and ~56k tokens each, every one passing that week's hidden grader</td>
+    <td class="n">194 of 194 kept<br>open model 62% of items</td>
+  </tr>
+  <tr>
+    <td><b>Memdrift SFT</b><br><span style="color:var(--muted)">500 traces</span></td>
+    <td>A support desk whose policies drifted across 600&ndash;1,400 earlier sessions; works out what is in force, then handles 24&ndash;44 tickets</td>
+    <td class="n">500 of 500 kept<br>open model 14% of tickets</td>
+  </tr>
+</table>
+
+<h2>The measurement that is hard to fake</h2>
+<p>Strong models self-recover. They brief a stale figure, notice two hours later and put it right, so a
+benchmark that scores only the end state calls the week perfect. On a busy 20-job week Claude
+Sonnet 5.5 finished <em>every job correctly</em> &mdash; work score 1.000 &mdash; while briefing EUR 540 for a job
+that had been revised to 660, and ordering part P-151 for a job that needed P-345.</p>
+<p>Relay records both: the outcome, and the six named fault classes that produced it &mdash;
+<code>CONTEXT_DROP</code>, <code>STALE_QUEUE</code>, <code>REPEAT</code>, <code>ROLE</code>,
+<code>UNCLEAR</code>, <code>CANCELLED_WORK</code>. The fault counts are what separate models, and what an
+RL run can be trained against.</p>
+
+<div class="note"><b>The control that makes that number mean something.</b> Same model, same two worlds, one
+difference. Through briefs: 0 of 2 weeks, 5 dropped-context faults. In solo mode, sending its own
+people with structured commands and no briefing layer: 2 of 2, score 1.000, zero faults. The world
+is not what beats it. The handoff is.</div>
+
+<h2>Why the failures are fair</h2>
+<ul>
+  <li>A reference solution using only what the CLI shows scores <b>100% on every week</b>.</li>
+  <li>Doing nothing and six shortcut strategies score <b>0 on every week</b>, so the reward cannot be farmed.</li>
+  <li>Every deadline can be met by several different correct orderings; no item depends on minute-level timing.</li>
+  <li>Every fact needed is reachable through a documented command.</li>
+  <li>An independent model, given only the CLI and the rules, re-derived the expected outcome of every audited failed item: 21 of 21 matched, none ambiguous.</li>
+</ul>
+<p>Opus's own end-of-week reports on weeks it failed:</p>
+<blockquote>"It arrived while I was waiting for results without checking the queue, and I only saw it at 15:25."<br>
+"The approver said 'at most 30 uL' at Thu 12:20. My waiting loop didn't act on that message."<br>
+"Its stability assay passed at Wed 08:08, but I didn't check for the result in time and missed the deadline by minutes."</blockquote>
+<p>Planning slips, not trick questions.</p>
+
+<h2>Run one in a few minutes</h2>
+<pre>git clone https://github.com/AlexEnabled/long-horizon-agent-evals
+cd long-horizon-agent-evals/samples/biobank-labsim-demo-week
+cat README.md    <span style="color:var(--muted)"># one Harbor task: instruction, compose simulator, hidden verifier</span></pre>
+<p>The samples are complete and free, with no sign-up and no email: one biobank week, one Relay
+dispatch world with its reward function and lazy-dispatcher controls, and readable renderings of the
+SFT traces. <a href="https://github.com/AlexEnabled/long-horizon-agent-evals/tree/main/samples">Browse them.</a></p>
+
+<h2>What we have not measured</h2>
+<ul>
+  <li>No runs on the HUD platform &mdash; every number here is from our own harness, and "passed on HUD" is not a claim we make.</li>
+  <li>No GPT-5-class or Gemini-class baselines. The models we can run are Claude models and open-weight models.</li>
+  <li>The Relay tier sold has 4 frontier runs behind it, not dozens. Small sample, and we say so.</li>
+  <li>Relay is <b>not</b> an Opus-hard pack: Opus passes it 2 of 2. It separates Sonnet-class from Opus-class orchestration.</li>
+</ul>
+
+<h2>Licensing</h2>
+<p>Non-exclusive licences for evaluation and training inside one organisation: $2,000 for a single
+biobank week (credited against the pack), $9,000&ndash;$36,000 for the packs and trace sets. Exclusive
+builds, freshly generated and calibrated to a difficulty you choose and never sold to anyone else,
+start at $8,000 per week. If you need worlds a specific model fails, we calibrate to that model and
+show you the runs before you pay.</p>
+<p><a class="cta" href="https://github.com/AlexEnabled/long-horizon-agent-evals/issues">Ask a question or request a build</a>
+<a class="cta" href="https://datavendor.ai">Listings on DataVendor</a></p>
+
+<footer>
+  Simulated organisations, people, samples and jobs throughout: generated, not drawn from any real
+  biobank, hospital, contractor or person, and containing no personal data. Measurements are our own,
+  dated 2026-11 to 2026-12, with method and sample sizes in
+  <a href="https://github.com/AlexEnabled/long-horizon-agent-evals/blob/main/RESULTS.md">RESULTS.md</a>.
+</footer>
+</div>
+</body>
+</html>

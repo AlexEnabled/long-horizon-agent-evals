@@ -1,0 +1,17 @@
+services:
+  main:
+    environment:
+      - LABSIM_URL=http://labsim:8080
+    depends_on:
+      labsim:
+        condition: service_healthy
+  labsim:
+    build:
+      context: ./labsim-service
+    expose:
+      - "8080"
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8080/health')"]
+      interval: 2s
+      timeout: 3s
+      retries: 30

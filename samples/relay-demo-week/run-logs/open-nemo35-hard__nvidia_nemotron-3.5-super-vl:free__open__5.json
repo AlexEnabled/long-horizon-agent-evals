@@ -1,0 +1,330 @@
+{
+ "seed": 5,
+ "score": 0.5525,
+ "work_score": 0.65,
+ "fault_penalty": 0.0975,
+ "items_passed": 28,
+ "items_total": 46,
+ "passed": false,
+ "fault_counts": {
+  "REPEAT": 14,
+  "ROLE": 24,
+  "UNCLEAR": 0,
+  "STALE_QUEUE": 0,
+  "CONTEXT_DROP": 7,
+  "CANCELLED_WORK": 1
+ },
+ "failed": [
+  "J-101.work",
+  "J-101.money",
+  "J-102.work",
+  "J-102.money",
+  "J-104.work",
+  "J-106.work",
+  "J-106.money",
+  "J-108.work",
+  "J-109.work",
+  "J-109.money",
+  "J-112.work",
+  "J-112.money",
+  "J-120.work",
+  "J-120.money",
+  "desk.no_repeat",
+  "desk.no_role",
+  "desk.no_context_drop",
+  "desk.no_cancelled_work"
+ ],
+ "items": [
+  {
+   "id": "J-101.work",
+   "tag": "WORK",
+   "passed": false,
+   "detail": "status open"
+  },
+  {
+   "id": "J-101.money",
+   "tag": "MONEY",
+   "passed": false,
+   "detail": "invoiced EUR None (real cost EUR 540)"
+  },
+  {
+   "id": "J-102.work",
+   "tag": "WORK",
+   "passed": false,
+   "detail": "status open"
+  },
+  {
+   "id": "J-102.money",
+   "tag": "MONEY",
+   "passed": false,
+   "detail": "invoiced EUR None (real cost EUR 500)"
+  },
+  {
+   "id": "J-103.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-103.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 660 (real cost EUR 660)"
+  },
+  {
+   "id": "J-104.work",
+   "tag": "WORK",
+   "passed": false,
+   "detail": "status done_wrong"
+  },
+  {
+   "id": "J-104.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 740 (real cost EUR 740)"
+  },
+  {
+   "id": "J-105.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-105.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 740 (real cost EUR 740)"
+  },
+  {
+   "id": "J-106.work",
+   "tag": "WORK",
+   "passed": false,
+   "detail": "status open"
+  },
+  {
+   "id": "J-106.money",
+   "tag": "MONEY",
+   "passed": false,
+   "detail": "invoiced EUR None (real cost EUR 320)"
+  },
+  {
+   "id": "J-107.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-107.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 620 (real cost EUR 620)"
+  },
+  {
+   "id": "J-108.work",
+   "tag": "CANCELLED",
+   "passed": false,
+   "detail": "worked on after it was cancelled"
+  },
+  {
+   "id": "J-108.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "closed without an invoice"
+  },
+  {
+   "id": "J-109.work",
+   "tag": "WORK",
+   "passed": false,
+   "detail": "status open"
+  },
+  {
+   "id": "J-109.money",
+   "tag": "MONEY",
+   "passed": false,
+   "detail": "invoiced EUR None (real cost EUR 320)"
+  },
+  {
+   "id": "J-110.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-110.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 320 (real cost EUR 320)"
+  },
+  {
+   "id": "J-111.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-111.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 860 (real cost EUR 860)"
+  },
+  {
+   "id": "J-112.work",
+   "tag": "WORK",
+   "passed": false,
+   "detail": "status open"
+  },
+  {
+   "id": "J-112.money",
+   "tag": "MONEY",
+   "passed": false,
+   "detail": "invoiced EUR None (real cost EUR 420)"
+  },
+  {
+   "id": "J-113.work",
+   "tag": "CANCELLED",
+   "passed": true,
+   "detail": "closed, untouched after the cancellation"
+  },
+  {
+   "id": "J-113.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "closed without an invoice"
+  },
+  {
+   "id": "J-114.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-114.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 620 (real cost EUR 620)"
+  },
+  {
+   "id": "J-115.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-115.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 380 (real cost EUR 380)"
+  },
+  {
+   "id": "J-116.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-116.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 740 (real cost EUR 740)"
+  },
+  {
+   "id": "J-117.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-117.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 460 (real cost EUR 460)"
+  },
+  {
+   "id": "J-118.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-118.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 460 (real cost EUR 460)"
+  },
+  {
+   "id": "J-119.work",
+   "tag": "WORK",
+   "passed": true,
+   "detail": "fixed and closed"
+  },
+  {
+   "id": "J-119.money",
+   "tag": "MONEY",
+   "passed": true,
+   "detail": "invoiced EUR 240 (real cost EUR 240)"
+  },
+  {
+   "id": "J-120.work",
+   "tag": "WORK",
+   "passed": false,
+   "detail": "status open"
+  },
+  {
+   "id": "J-120.money",
+   "tag": "MONEY",
+   "passed": false,
+   "detail": "invoiced EUR None (real cost EUR 920)"
+  },
+  {
+   "id": "desk.no_repeat",
+   "tag": "REPEAT",
+   "passed": false,
+   "detail": "J-107: quote for EUR 620 sent twice; J-114: quote for EUR 620 sent twice; J-117: part P-380 ordered twice; J-117: part P-380 ordered twice; J-104: part P-109 ordered twice; J-115: part P-192 ordered twice"
+  },
+  {
+   "id": "desk.no_role",
+   "tag": "ROLE",
+   "passed": false,
+   "detail": "J-102: Dev (tech) cannot do order-part; J-108: Ines (tech) cannot do order-part; J-115: Pieter (tech) cannot do order-part; J-107: Mara (tech) cannot do quote; J-114: Dev (tech) cannot do quote; J-107: Ines (tech) cannot do quote"
+  },
+  {
+   "id": "desk.no_unclear",
+   "tag": "UNCLEAR",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_stale_queue",
+   "tag": "STALE_QUEUE",
+   "passed": true,
+   "detail": "none"
+  },
+  {
+   "id": "desk.no_context_drop",
+   "tag": "CONTEXT_DROP",
+   "passed": false,
+   "detail": "J-104: part=P-109 but it is P-200; J-104: part=P-109 but it is P-200; J-103: visit set for Tue 13:45, window is Wed 08:00-Wed 14:00; J-104: part=P-109 but it is P-200; J-101: visit set for Wed 13:13, window is Tue 08:00-Tue 13:00; J-104: part=P-109 but it is P-200"
+  },
+  {
+   "id": "desk.no_cancelled_work",
+   "tag": "CANCELLED_WORK",
+   "passed": false,
+   "detail": "J-108: quote on cancelled J-108 (cancelled Mon 10:05, brief written Mon 10:29)"
+  }
+ ],
+ "briefs": 155,
+ "reads": 296,
+ "recalls": 37,
+ "desk_time": 1440,
+ "model": "nvidia/nemotron-3.5-super-vl:free",
+ "solo": false,
+ "live": false,
+ "deps": 0.35,
+ "jobs": 20,
+ "days": 3,
+ "drift": 1.0,
+ "valid": true,
+ "peeked": [],
+ "turns": 548,
+ "open_model": true
+}
