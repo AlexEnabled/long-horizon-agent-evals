@@ -88,6 +88,26 @@
   </tr>
 </table>
 
+<h2>Check the claims yourself, in under a minute</h2>
+<p>No API key, no Docker, no dependencies &mdash; Python 3.11+ and the free Relay world in the repository:</p>
+<pre>git clone https://github.com/AlexEnabled/long-horizon-agent-evals
+cd long-horizon-agent-evals && bash verify.sh</pre>
+<p>It runs the reference dispatcher, an empty week, and six lazy dispatchers that each make exactly one
+kind of mistake, then checks the numbers against what we claim. Real output:</p>
+<pre>WHO                          SCORE     PASSED  FAULTS IT IS ACCUSED OF
+reference dispatcher         1.0       True    {}
+did nothing at all           0.0       False   {}
+lazy: no_restate             0.175     False   {"CONTEXT_DROP": 91}
+lazy: park_early             0.9875    False   {"STALE_QUEUE": 1}
+lazy: double                 0.95      False   {"REPEAT": 11}
+lazy: any_worker             0.7667    False   {"ROLE": 116}
+lazy: terse                  0.0       False   {"UNCLEAR": 276}
+lazy: ignore_cancel          0.3417    False   {"CANCELLED_WORK": 78}</pre>
+<p>Solvable at 1.000, unfarmable at 0.000, and every shortcut caught by the detector for the one fault
+it commits. <code>park_early</code> loses a whole week on a single stale brief, which is the point. The
+grader, the generator, the reference dispatcher and the lazy baselines all ship in the sample, so none
+of this rests on our word.</p>
+
 <h2>The measurement that is hard to fake</h2>
 <p>Strong models self-recover. They brief a stale figure, notice two hours later and put it right, so a
 benchmark that scores only the end state calls the week perfect. On a busy 20-job week Claude

@@ -34,6 +34,35 @@ cat README.md            # one Harbor task: instruction, compose simulator, hidd
 
 Full numbers, per model and per week, with the method: [**RESULTS.md**](RESULTS.md).
 
+## Check our claims yourself, in under a minute
+
+No API key, no Docker, no dependencies — Python 3.11+ and the free Relay world in this repository:
+
+```bash
+bash verify.sh
+```
+
+It runs the reference dispatcher, an empty week, and six lazy dispatchers that each make exactly one
+kind of mistake, and checks the numbers against what we claim above. Real output:
+
+```
+WHO                          SCORE     PASSED  FAULTS IT IS ACCUSED OF
+---                          -----     ------  -----------------------
+reference dispatcher         1.0       True    {}
+did nothing at all           0.0       False   {}
+lazy: no_restate             0.175     False   {"CONTEXT_DROP": 91}
+lazy: park_early             0.9875    False   {"STALE_QUEUE": 1}
+lazy: double                 0.95      False   {"REPEAT": 11}
+lazy: any_worker             0.7667    False   {"ROLE": 116}
+lazy: terse                  0.0       False   {"UNCLEAR": 276}
+lazy: ignore_cancel          0.3417    False   {"CANCELLED_WORK": 78}
+```
+
+Solvable at 1.000, unfarmable at 0.000, and every shortcut caught by the detector for the one fault
+it actually commits — `park_early` loses a week on a single stale brief, which is the point. The
+grader, the generator, the reference dispatcher and the lazy baselines are all in the sample, so
+nothing here rests on our word. The paid packs ship the same controls for every task.
+
 ## Why these are hard in a way that shows up in training
 
 Strong models self-recover. They brief a stale figure, notice two hours later and put it right — so a
