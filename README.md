@@ -37,7 +37,7 @@ model-free gold check that a CLI-only reference solves the week through the same
 
 | Hub environment | What you get |
 |---|---|
-| [`enabled/labsim-biobank-demo`](https://app.primeintellect.ai/dashboard/environments/enabled/labsim-biobank-demo) | Four biobank release-desk weeks, 18 requests each; reward is the share of requests whose final state is right, graded by the same hidden test bank the paid pack ships |
+| [`enabled/labsim-biobank-demo`](https://app.primeintellect.ai/dashboard/environments/enabled/labsim-biobank-demo) | Eight biobank release-desk weeks, 18 requests each; reward is the share of requests whose final state is right, graded by the same hidden test bank the paid pack ships |
 | [`enabled/relay-handoff-demo`](https://app.primeintellect.ai/dashboard/environments/enabled/relay-handoff-demo) | Six dispatch weeks where the agent acts only through written briefs; the six handoff fault classes come back as metrics beside the end-state score |
 
 Full numbers, per model and per week, with the method: [**RESULTS.md**](RESULTS.md).
