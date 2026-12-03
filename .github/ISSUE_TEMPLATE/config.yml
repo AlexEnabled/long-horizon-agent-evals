@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Run a pack for free first
+    url: https://github.com/AlexEnabled/long-horizon-agent-evals/tree/main/samples
+    about: Complete samples, no sign-up - one biobank week, one dispatch world, five SFT weeks with the replay checker.
+  - name: Install an environment from the Prime Intellect Hub
+    url: https://app.primeintellect.ai/dashboard/environments/enabled/labsim-biobank-demo
+    about: prime env install enabled/labsim-biobank-demo, or enabled/relay-handoff-demo. Each one validates itself before you spend a token.

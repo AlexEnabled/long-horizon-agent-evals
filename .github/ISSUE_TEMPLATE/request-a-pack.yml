@@ -1,0 +1,50 @@
+name: Ask about a pack, or request a build
+description: Buyers, brokers and labs - start here. Nothing is public that you do not write here.
+title: "[request] "
+labels: ["buyer"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is the contact route for the long-horizon agent packs. Every number in it
+        comes with its method in [RESULTS.md](../../blob/main/RESULTS.md), and the samples are free
+        to run with no sign-up.
+  - type: dropdown
+    id: want
+    attributes:
+      label: What would be useful
+      options:
+        - A sample pack sent over
+        - A licence quote for a pack as it stands
+        - An exclusive build, calibrated to a model and difficulty we name
+        - Subcontract work for a lab customer of ours
+        - A question about the method or the grading
+    validations:
+      required: true
+  - type: dropdown
+    id: which
+    attributes:
+      label: Which set
+      multiple: true
+      options:
+        - Biobank Ops labsim (24 / 8 / 1 weeks, Harbor)
+        - Relay orchestration and handoffs
+        - Relay dispatch SFT traces (298 weeks)
+        - Biobank SFT traces (194 weeks)
+        - Memdrift SFT traces (500 worlds)
+        - Something not listed yet
+  - type: textarea
+    id: shape
+    attributes:
+      label: What the work has to look like
+      description: >
+        The more concrete the better: which model has to fail it, how long a run may take, the format
+        you grade in (Harbor, verifiers, your own), exclusivity, and when you need it.
+      placeholder: |
+        e.g. "We need weeks that Opus-class models fail at least 80% of the time, in Harbor format,
+        exclusive, 20 of them, graded on end state, by mid-January."
+  - type: input
+    id: reply
+    attributes:
+      label: Where to reply
+      description: An address or a handle. Leave it blank and we will answer in this thread.
