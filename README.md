@@ -63,6 +63,19 @@ it actually commits — `park_early` loses a week on a single stale brief, which
 grader, the generator, the reference dispatcher and the lazy baselines are all in the sample, so
 nothing here rests on our word. The paid packs ship the same controls for every task.
 
+### ...or run your own model on it
+
+```bash
+export OPENAI_API_KEY=...                              # your key, your spend
+export OPENAI_BASE_URL=https://openrouter.ai/api/v1    # or any OpenAI-compatible endpoint
+python3 run_model.py --model anthropic/claude-sonnet-4.5
+```
+
+The model gets exactly one tool — `relay`, which runs one command at the desk — so no container is
+needed. When the week ends you get the score, whether it passed, and the count of each named fault
+class, from the same grader that ships with the paid pack. The demo world is an easier tier than the
+one we sell, so a strong model should pass it; what you are looking at is the fault profile.
+
 ## Why these are hard in a way that shows up in training
 
 Strong models self-recover. They brief a stale figure, notice two hours later and put it right — so a

@@ -108,6 +108,14 @@ it commits. <code>park_early</code> loses a whole week on a single stale brief, 
 grader, the generator, the reference dispatcher and the lazy baselines all ship in the sample, so none
 of this rests on our word.</p>
 
+<h2>&hellip;or run your own model on it</h2>
+<pre>export OPENAI_API_KEY=...                           <span style="color:var(--muted)"># your key, your spend</span>
+export OPENAI_BASE_URL=https://openrouter.ai/api/v1
+python3 run_model.py --model anthropic/claude-sonnet-4.5</pre>
+<p>The model gets exactly one tool &mdash; <code>relay</code>, which runs one command at the desk &mdash; so no
+container is needed. You get the score, whether the week passed, and the count of each named fault class,
+from the same grader that ships with the paid pack.</p>
+
 <h2>The measurement that is hard to fake</h2>
 <p>Strong models self-recover. They brief a stale figure, notice two hours later and put it right, so a
 benchmark that scores only the end state calls the week perfect. On a busy 20-job week Claude
