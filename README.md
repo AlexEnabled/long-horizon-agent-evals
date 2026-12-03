@@ -76,12 +76,16 @@ cd samples/relay-demo-week/tasks/relay-0090/environment/repo
 python3 ../../tests/cliref.py .      # same world, text in and text out
 ```
 
-Measured over 12 freshly generated worlds each: **12 of 12 perfect weeks at 1.000** on the 12-job
-tier this demo comes from (189 reads, 60 briefs), and a mean **0.928** on the busy 20-job tier we
-sell, where it runs out of week rather than out of judgment. Claude Opus 5.5 passes that harder tier
-on 82-88 reads and 119 briefs, so it *is* solvable from printed text - our scripted desk simply reads
-less economically than a frontier model does. That tier therefore measures two things at once:
-handoff memory, and how economically a desk reads. We would rather you heard that from us.
+Measured: **12 of 12 perfect weeks at 1.000** on the 12-job tier this demo comes from (189 reads, 60
+briefs), and on the 24 worlds the paid pack ships, a mean **0.931** with 5 perfect weeks (128 reads,
+109 briefs) - where it falls short it has run out of week, not out of judgment. Claude Opus 5.5
+passes that harder tier on 82-88 reads and 119 briefs, so it *is* solvable from printed text; our
+scripted desk simply reads less economically than a frontier model does.
+
+Told to re-read its inbox before every single brief, the same reference drops to a mean **0.562**. On
+a busy desk, checking before every handoff and finishing the week are not both possible - which is
+the trade-off the harder tier is built to measure, alongside handoff memory. We would rather you
+heard that from us than found it.
 
 Solvable at 1.000, unfarmable at 0.000, and every shortcut caught by the detector for the one fault
 it actually commits — `park_early` loses a week on a single stale brief, which is the point. The

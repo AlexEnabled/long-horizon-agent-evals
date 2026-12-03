@@ -114,12 +114,14 @@ of this rests on our word.</p>
 <p>The first reference plays by the same clock and pays for every read and every brief, but it reads the
 simulator's state in Python, so it needs far fewer reads than an agent does. We do not leave a fairness
 claim resting on that, which is why <code>cliref.py</code> ships as well: it may use nothing but the text
-the desk printed to it. Over 12 freshly generated worlds each, it scores <b>12 of 12 perfect weeks at
-1.000</b> on the 12-job tier this demo comes from, and a mean <b>0.928</b> on the busy 20-job tier we
-sell, where it runs out of week rather than out of judgment. Claude Opus 5.5 passes that harder tier on
-82&ndash;88 reads and 119 briefs, so it <i>is</i> solvable from printed text &mdash; our scripted desk
-simply reads less economically than a frontier model. That tier measures two things at once: handoff
-memory, and how economically a desk reads. You should hear that from us, not discover it.</p>
+the desk printed to it. It scores <b>12 of 12 perfect weeks at 1.000</b> on the 12-job tier
+this demo comes from, and on the 24 worlds the paid pack ships, a mean <b>0.931</b> with 5 perfect weeks
+&mdash; where it falls short it has run out of week, not out of judgment. Claude Opus 5.5 passes that
+harder tier on 82&ndash;88 reads and 119 briefs, so it <i>is</i> solvable from printed text; our scripted
+desk simply reads less economically than a frontier model. Told to re-read its inbox before every single
+brief, the same reference drops to a mean <b>0.562</b>: on a busy desk, checking before every handoff and
+finishing the week are not both possible. That is the trade-off the harder tier measures, alongside
+handoff memory &mdash; and you should hear it from us, not discover it.</p>
 
 <p>Relay also runs as a <a href="https://app.primeintellect.ai/dashboard/environments/enabled/relay-handoff-demo">Prime
 Intellect Hub environment</a> (<code>prime env install enabled/relay-handoff-demo</code>): six frozen demo
