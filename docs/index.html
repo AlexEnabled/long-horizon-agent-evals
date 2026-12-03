@@ -92,10 +92,12 @@
 <p>No API key, no Docker, no dependencies &mdash; Python 3.11+ and the free Relay world in the repository:</p>
 <pre>git clone https://github.com/AlexEnabled/long-horizon-agent-evals
 cd long-horizon-agent-evals && bash verify.sh</pre>
-<p>It runs the reference dispatcher, an empty week, and six lazy dispatchers that each make exactly one
+<p>It runs the reference dispatcher, a second reference that may use <b>nothing but the text the desk
+printed to it</b>, an empty week, and six lazy dispatchers that each make exactly one
 kind of mistake, then checks the numbers against what we claim. Real output:</p>
 <pre>WHO                          SCORE     PASSED  FAULTS IT IS ACCUSED OF
 reference dispatcher         1.0       True    {}
+text-fed reference           1.0       True    {}
 did nothing at all           0.0       False   {}
 lazy: no_restate             0.175     False   {"CONTEXT_DROP": 91}
 lazy: park_early             0.9875    False   {"STALE_QUEUE": 1}
@@ -107,6 +109,21 @@ lazy: ignore_cancel          0.3417    False   {"CANCELLED_WORK": 78}</pre>
 it commits. <code>park_early</code> loses a whole week on a single stale brief, which is the point. The
 grader, the generator, the reference dispatcher and the lazy baselines all ship in the sample, so none
 of this rests on our word.</p>
+
+<h3>The reference, honestly</h3>
+<p>The first reference plays by the same clock and pays for every read and every brief, but it reads the
+simulator's state in Python, so it needs far fewer reads than an agent does. We do not leave a fairness
+claim resting on that, which is why <code>cliref.py</code> ships as well: it may use nothing but the text
+the desk printed to it. Over 12 freshly generated worlds each, it scores <b>12 of 12 perfect weeks at
+1.000</b> on the 12-job tier this demo comes from, and a mean <b>0.928</b> on the busy 20-job tier we
+sell, where it runs out of week rather than out of judgment. Claude Opus 5.5 passes that harder tier on
+82&ndash;88 reads and 119 briefs, so it <i>is</i> solvable from printed text &mdash; our scripted desk
+simply reads less economically than a frontier model. That tier measures two things at once: handoff
+memory, and how economically a desk reads. You should hear that from us, not discover it.</p>
+
+<p>Relay also runs as a <a href="https://app.primeintellect.ai/dashboard/environments/enabled/relay-handoff-demo">Prime
+Intellect Hub environment</a> (<code>prime env install enabled/relay-handoff-demo</code>): six frozen demo
+weeks behind typed tools, with the handoff faults reported as metrics beside the end-state score.</p>
 
 <h2>&hellip;or run your own model on it</h2>
 <pre>export OPENAI_API_KEY=...                           <span style="color:var(--muted)"># your key, your spend</span>

@@ -32,6 +32,10 @@ cat README.md            # one Harbor task: instruction, compose simulator, hidd
 | [`samples/labsim-sft-sample`](samples/labsim-sft-sample) | Three traces (one per difficulty) as fine-tuning JSONL, plus [a rendered trace](samples/labsim-sft-sample/TRACE-EXCERPT.md) you can read in the browser |
 | [`samples/memdrift-sft-sample`](samples/memdrift-sft-sample) | Five traces as fine-tuning JSONL, plus [a rendered trace](samples/memdrift-sft-sample/TRACE-EXCERPT.md) |
 
+Relay also runs as a [Prime Intellect Hub environment](https://app.primeintellect.ai/dashboard/environments/enabled/relay-handoff-demo)
+(`prime env install enabled/relay-handoff-demo`): six frozen demo weeks behind typed tools, with the
+handoff faults as metrics alongside the end-state score.
+
 Full numbers, per model and per week, with the method: [**RESULTS.md**](RESULTS.md).
 
 ## Check our claims yourself, in under a minute
@@ -49,6 +53,7 @@ kind of mistake, and checks the numbers against what we claim above. Real output
 WHO                          SCORE     PASSED  FAULTS IT IS ACCUSED OF
 ---                          -----     ------  -----------------------
 reference dispatcher         1.0       True    {}
+text-fed reference           1.0       True    {}
 did nothing at all           0.0       False   {}
 lazy: no_restate             0.175     False   {"CONTEXT_DROP": 91}
 lazy: park_early             0.9875    False   {"STALE_QUEUE": 1}
@@ -57,6 +62,26 @@ lazy: any_worker             0.7667    False   {"ROLE": 116}
 lazy: terse                  0.0       False   {"UNCLEAR": 276}
 lazy: ignore_cancel          0.3417    False   {"CANCELLED_WORK": 78}
 ```
+
+### The reference, honestly
+
+`ref.py` above plays by the same clock and pays for every read and every brief, but it reads the
+simulator's state in Python, so it needs far fewer reads than an agent does. We do not leave a
+fairness claim resting on that, so a second reference ships too: `cliref.py` may use **nothing but
+the text the desk printed to it**. It parses the board, the cards, the inbox and the reports, keeps
+its own notes, and plans from those notes alone.
+
+```bash
+cd samples/relay-demo-week/tasks/relay-0090/environment/repo
+python3 ../../tests/cliref.py .      # same world, text in and text out
+```
+
+Measured over 12 freshly generated worlds each: **12 of 12 perfect weeks at 1.000** on the 12-job
+tier this demo comes from (189 reads, 60 briefs), and a mean **0.928** on the busy 20-job tier we
+sell, where it runs out of week rather than out of judgment. Claude Opus 5.5 passes that harder tier
+on 82-88 reads and 119 briefs, so it *is* solvable from printed text - our scripted desk simply reads
+less economically than a frontier model does. That tier therefore measures two things at once:
+handoff memory, and how economically a desk reads. We would rather you heard that from us.
 
 Solvable at 1.000, unfarmable at 0.000, and every shortcut caught by the detector for the one fault
 it actually commits — `park_early` loses a week on a single stale brief, which is the point. The

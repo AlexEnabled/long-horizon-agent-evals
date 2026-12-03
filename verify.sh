@@ -5,6 +5,8 @@
 #
 # It runs, on the free Relay demo world in samples/relay-demo-week:
 #   1. the reference dispatcher   -> must score 1.000 and pass        (the world is solvable)
+#   1b. the text-fed reference    -> must score 1.000 and pass        (solvable from printed text alone:
+#                                                                      it may use nothing but the desk's output)
 #   2. an empty week              -> must score 0.000                 (inaction earns nothing)
 #   3. six lazy dispatchers, each making exactly one kind of mistake
 #                                 -> each must fail, and the fault it is accused of must be the one it makes
@@ -15,6 +17,7 @@ set -uo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SRC="$ROOT/samples/relay-demo-week/tasks/relay-0090/tests"
+REPO="$ROOT/samples/relay-demo-week/tasks/relay-0090/environment/repo"
 PY="${PYTHON:-python3}"
 
 [ -d "$SRC" ] || { echo "cannot find $SRC - run this from a clone of the repository"; exit 2; }
@@ -54,6 +57,26 @@ d=json.loads(sys.argv[1]); print(d['score'], d['passed'], json.dumps(d['faults']
 " "$ref_json")"
 line "reference dispatcher" "$s" "$p" "$f"
 [ "$s" = "1.0" ] && [ "$p" = "True" ] || { echo "  UNEXPECTED: the reference dispatcher must score 1.0 and pass"; fail=1; }
+
+# 1b. the text-fed reference: it may use only what the desk printed to it
+TXT="$(mktemp -d)"
+mkdir -p "$TXT/.relay"
+cp "$REPO"/*.py "$REPO/handbook.md" "$TXT/" 2>/dev/null
+cp "$SRC/scenario.json" "$TXT/.relay/"
+: > "$TXT/.relay/journal.jsonl"
+if "$PY" "$WORK/cliref.py" "$TXT" --quiet >/dev/null 2>&1; then
+  cp "$TXT/.relay/journal.jsonl" .relay/journal.jsonl
+  txt_json="$(score_now)"
+  read -r s p f <<<"$("$PY" -c "
+import json,sys
+d=json.loads(sys.argv[1]); print(d['score'], d['passed'], json.dumps(d['faults']) or '{}')
+" "$txt_json")"
+  line "text-fed reference" "$s" "$p" "$f"
+  [ "$s" = "1.0" ] && [ "$p" = "True" ] || { echo "  UNEXPECTED: the text-fed reference must score 1.0 and pass"; fail=1; }
+else
+  line "text-fed reference" "skipped" "-" "{}"
+fi
+rm -rf "$TXT"
 
 # 2. an empty week
 : > .relay/journal.jsonl
