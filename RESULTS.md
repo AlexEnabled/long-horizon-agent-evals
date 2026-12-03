@@ -105,10 +105,10 @@ once, invoicing the real cost, and closing cancelled work without an invoice.
 - **298 of 298 kept**: a week is written to the file only if the hidden grader scores it 1.000 with
   zero handoff faults of any of the six classes.
 - **Every trace replays.** `sftcheck.py` rebuilds each week from the recipe carried in the record,
-  runs the trace's bash commands through a real shell in order, and grades the end state. A replay of
-  the whole file is in progress; the figure published here will be what it reports. Confirmed so far:
-  every trace of the sold tier (5 of 5) and the 20 the pack's own audit replays. The five free sample
-  weeks ship with that checker, so this is a claim you can run rather than one you have to believe.
+  runs the trace's bash commands through a real shell in order, and grades the end state. **298 of 298
+  reproduce the score they claim**, the whole file, one week at a time (2026-12-03). The five free
+  sample weeks ship with that checker, so this is a claim you can run rather than one you have to
+  believe.
 - 68,827 tool calls; median 244 calls and 80 briefs per week; 15,073 distinct stated reasons;
   ~13.2M tokens across 138,548 messages.
 - Four tiers: 120 weeks at 12 jobs, 119 at 16 jobs with cross-job dependencies, 54 at 20 jobs with
