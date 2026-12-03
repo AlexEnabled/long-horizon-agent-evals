@@ -82,6 +82,11 @@
     <td class="n">194 of 194 kept<br>open model 62% of items</td>
   </tr>
   <tr>
+    <td><b>Relay dispatch SFT</b><br><span style="color:var(--muted)">298 traces</span></td>
+    <td>Complete dispatch weeks recorded as a shell agent, a median of 244 tool calls and 80 written briefs each, the reason stated before every brief</td>
+    <td class="n">298 of 298 perfect<br>20 of 20 replay<br>open model 0.552</td>
+  </tr>
+  <tr>
     <td><b>Memdrift SFT</b><br><span style="color:var(--muted)">500 traces</span></td>
     <td>A support desk whose policies drifted across 600&ndash;1,400 earlier sessions; works out what is in force, then handles 24&ndash;44 tickets</td>
     <td class="n">500 of 500 kept<br>open model 14% of tickets</td>
@@ -172,8 +177,8 @@ is not what beats it. The handoff is.</div>
 cd long-horizon-agent-evals/samples/biobank-labsim-demo-week
 cat README.md    <span style="color:var(--muted)"># one Harbor task: instruction, compose simulator, hidden verifier</span></pre>
 <p>The samples are complete and free, with no sign-up and no email: one biobank week, one Relay
-dispatch world with its reward function and lazy-dispatcher controls, and readable renderings of the
-SFT traces. <a href="https://github.com/AlexEnabled/long-horizon-agent-evals/tree/main/samples">Browse them.</a></p>
+dispatch world with its reward function and lazy-dispatcher controls, five complete dispatch weeks as
+fine-tuning JSONL with the replay checker, and readable renderings of the SFT traces. <a href="https://github.com/AlexEnabled/long-horizon-agent-evals/tree/main/samples">Browse them.</a></p>
 
 <h2>What we have not measured</h2>
 <ul>

@@ -31,6 +31,7 @@ cat README.md            # one Harbor task: instruction, compose simulator, hidd
 | [`samples/relay-demo-week`](samples/relay-demo-week) | One 12-job dispatch world with the generator, the reward function (`reward.py`, dense and `--trace` per-action), the six lazy-dispatcher controls, a walkthrough and the pack's results |
 | [`samples/labsim-sft-sample`](samples/labsim-sft-sample) | Three traces (one per difficulty) as fine-tuning JSONL, plus [a rendered trace](samples/labsim-sft-sample/TRACE-EXCERPT.md) you can read in the browser |
 | [`samples/memdrift-sft-sample`](samples/memdrift-sft-sample) | Five traces as fine-tuning JSONL, plus [a rendered trace](samples/memdrift-sft-sample/TRACE-EXCERPT.md) |
+| [`samples/relay-sft-sample`](samples/relay-sft-sample) | Five complete dispatch weeks as fine-tuning JSONL (187-285 tool calls each), the replay checker, plus [a rendered trace](samples/relay-sft-sample/TRACE-EXCERPT.md) |
 
 Two of these also run as **Prime Intellect Hub environments**, installable in one command, each with a
 model-free gold check that a CLI-only reference solves the week through the same tools:
