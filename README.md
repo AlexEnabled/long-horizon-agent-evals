@@ -1,6 +1,6 @@
 # Long-horizon agent environments — free runnable samples and measured failure rates
 
-Four environments where an agent has to run a whole simulated work period, not answer a question.
+Five sets where an agent has to run a whole simulated work period, not answer a question.
 Nothing is in files: volumes, assay results, approvals, inbox messages, worker reports and policy
 changes appear **only when the agent acts**, and simulated time passes with every command. Actions
 are final. A hidden verifier grades the end state in a container the agent cannot reach.
@@ -32,9 +32,13 @@ cat README.md            # one Harbor task: instruction, compose simulator, hidd
 | [`samples/labsim-sft-sample`](samples/labsim-sft-sample) | Three traces (one per difficulty) as fine-tuning JSONL, plus [a rendered trace](samples/labsim-sft-sample/TRACE-EXCERPT.md) you can read in the browser |
 | [`samples/memdrift-sft-sample`](samples/memdrift-sft-sample) | Five traces as fine-tuning JSONL, plus [a rendered trace](samples/memdrift-sft-sample/TRACE-EXCERPT.md) |
 
-Relay also runs as a [Prime Intellect Hub environment](https://app.primeintellect.ai/dashboard/environments/enabled/relay-handoff-demo)
-(`prime env install enabled/relay-handoff-demo`): six frozen demo weeks behind typed tools, with the
-handoff faults as metrics alongside the end-state score.
+Two of these also run as **Prime Intellect Hub environments**, installable in one command, each with a
+model-free gold check that a CLI-only reference solves the week through the same tools:
+
+| Hub environment | What you get |
+|---|---|
+| [`enabled/labsim-biobank-demo`](https://app.primeintellect.ai/dashboard/environments/enabled/labsim-biobank-demo) | Four biobank release-desk weeks, 18 requests each; reward is the share of requests whose final state is right, graded by the same hidden test bank the paid pack ships |
+| [`enabled/relay-handoff-demo`](https://app.primeintellect.ai/dashboard/environments/enabled/relay-handoff-demo) | Six dispatch weeks where the agent acts only through written briefs; the six handoff fault classes come back as metrics beside the end-state score |
 
 Full numbers, per model and per week, with the method: [**RESULTS.md**](RESULTS.md).
 
