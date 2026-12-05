@@ -130,10 +130,16 @@ handoff memory &mdash; and you should hear it from us, not discover it.</p>
 
 <h3>Or install them from the Prime Intellect Hub</h3>
 <pre>prime env install enabled/labsim-biobank-demo   <span style="color:var(--muted)"># 8 biobank release-desk weeks</span>
-prime env install enabled/relay-handoff-demo    <span style="color:var(--muted)"># 6 dispatch weeks, handoff faults as metrics</span></pre>
-<p>Both carry a model-free gold check: a reference policy that reads nothing but CLI output solves every
-shipped week through the same tools, so the environment proves its own solvability before you spend a
-token on it.</p>
+prime env install enabled/relay-handoff-demo    <span style="color:var(--muted)"># 6 dispatch weeks, handoff faults as metrics</span>
+prime env install enabled/memdrift-memory-demo  <span style="color:var(--muted)"># 20 memory tasks: what is in force today?</span></pre>
+<p>Each carries a model-free gold check: a reference policy that reads nothing but CLI output solves
+every shipped week through the same tools, so the environment proves its own solvability before you
+spend a token on it. The memdrift environment is the newest &mdash; twenty tasks where a requirement
+is set, revised, scheduled for a future date, cancelled and contradicted by decoys across three
+hundred past sessions, and the agent has to act on what is in force <em>today</em>. Every task
+certifies that five shortcut readers &mdash; take the stale value, take the latest mention, ignore
+schedules, ignore cancellations, believe hypotheticals &mdash; each score at most 50%, so a high
+score cannot be reached by one of those habits.</p>
 
 <h2>&hellip;or run your own model on it</h2>
 <pre>export OPENAI_API_KEY=...                           <span style="color:var(--muted)"># your key, your spend</span>
@@ -197,14 +203,15 @@ show you the runs before you pay.</p>
 <p><a class="cta" href="https://github.com/AlexEnabled/long-horizon-agent-evals/issues">Ask a question or request a build</a>
 <a class="cta" href="https://app.primeintellect.ai/dashboard/environments/enabled/labsim-biobank-demo">Run one free on Prime Intellect</a></p>
 
-<p class="note">Seventeen of these worlds are published as installable environments on the Prime
-Intellect Hub &mdash; the biobank release desk, the Relay dispatch desk and fifteen Forgeworks
-replica-company desks. They load under <code>verifiers</code>, ship the same hidden graders as the
+<p class="note">Eighteen of these worlds are published as installable environments on the Prime
+Intellect Hub &mdash; the biobank release desk, the Relay dispatch desk, the memdrift memory tasks
+and fifteen Forgeworks replica-company desks. They load under <code>verifiers</code>, ship the same hidden graders as the
 paid packs, and each one has a model-free reference policy that scores 100% from the CLI alone. Run
 them against your own model before you talk to us about a licence &mdash; start with the
 <a href="https://app.primeintellect.ai/dashboard/environments/enabled/labsim-biobank-demo">biobank
-release desk</a> or the <a href="https://app.primeintellect.ai/dashboard/environments/enabled/relay-handoff-demo">Relay
-dispatch desk</a>, or install any of them with
+release desk</a>, the <a href="https://app.primeintellect.ai/dashboard/environments/enabled/relay-handoff-demo">Relay
+dispatch desk</a> or the <a href="https://app.primeintellect.ai/dashboard/environments/enabled/memdrift-memory-demo">memdrift
+memory tasks</a>, or install any of them with
 <code>prime env install enabled/&lt;name&gt;</code>.</p>
 
 <footer>
